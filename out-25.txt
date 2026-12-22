@@ -1,0 +1,8 @@
+> shot hesaplar2  [0.2 sn]
+182567 bayt
+> xy 74 271  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot hesapform  [0.2 sn]
+175113 bayt
