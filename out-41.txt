@@ -1,0 +1,24 @@
+> xy 127 800  [1.1 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot hesap  [0.2 sn]
+424003 bayt
+> xy 196 397  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot duzenle  [0.3 sn]
+183504 bayt
+> xy 196 345  [1.2 sn]
+tamam
+> wait 5  [5.0 sn]
+tamam
+> shot klavye  [0.4 sn]
+193280 bayt
+> xy 370 508  [1.1 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot klavyekapali  [0.3 sn]
+193442 bayt
