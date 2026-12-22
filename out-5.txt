@@ -1,0 +1,24 @@
+> has ~View More  [0.4 sn]
+75 'View More' 276,247 82x136 ; 48 'View More' 276,337 82x14
+> xy 370 724  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot viewmore  [0.4 sn]
+757829 bayt
+> has ~Add to Home  [0.4 sn]
+yok
+> drag 196 760 196 300 500  [2.2 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot viewmore2  [1.2 sn]
+642399 bayt
+> has ~Add to Home  [0.8 sn]
+75 'Add to Home Screen' 16,548 361x50 ; 48 'Add to Home Screen' 72,563 289x20
+> sh xcrun simctl spawn $UDID defaults read -g AppleLanguages; xcrun simctl spawn $UDID defaults read -g AppleLocale  [7.8 sn]
+(
+    en
+)
+en_US
+
