@@ -1,0 +1,45 @@
+> xy 368 127  [0.8 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> home  [0.5 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> xy 332 210  [4.2 sn]
+tamam
+> wait 15  [15.0 sn]
+tamam
+> home  [0.5 sn]
+tamam
+> wait 5  [5.0 sn]
+tamam
+> xy 332 210  [3.7 sn]
+tamam
+> wait 7  [7.0 sn]
+tamam
+> xy 127 800  [0.8 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> xy 196 397  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> sh nohup xcrun simctl io $UDID recordVideo --codec h264 --force /tmp/cz/v2.mp4 >/tmp/cz/v.log 2>&1 & echo $! >/tmp/cz/vpid; sleep 2  [2.5 sn]
+
+> xy 196 509  [1.0 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot kb1  [1.2 sn]
+169151 bayt
+> xy 351 508  [1.0 sn]
+tamam
+> wait 3  [3.4 sn]
+tamam
+> shot kb2  [3.7 sn]
+185905 bayt
+> sh kill -INT $(cat /tmp/cz/vpid); sleep 3; mv /tmp/cz/v2.mp4 /tmp/cz/shots/45-v2.mp4; ls -la /tmp/cz/shots | tail -1  [5.7 sn]
+-rw-r--r--@  1 runner  wheel   53502 Dec 22 17:33 45-v2.mp4
+
