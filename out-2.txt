@@ -1,0 +1,44 @@
+> sh xcrun simctl io $UDID screenshot --type=png /tmp/cz/shots/2-simctl.png; ls -la /tmp/cz/shots; system_profiler SPDisplaysDataType | head -20; sysctl -n machdep.cpu.brand_string hw.ncpu; uptime  [17.9 sn]
+Note: No display specified. Defaulting to display: 6DB5AF76-BEE1-4BCF-9E2F-F7F54A2ACFCD (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/cz/shots/2-simctl.png
+total 976
+drwxr-xr-x  3 runner  wheel      96 Dec 22 16:48 .
+drwxr-xr-x  9 runner  wheel     288 Dec 22 16:48 ..
+-rw-r--r--@ 1 runner  wheel  498724 Dec 22 16:48 2-simctl.png
+2026-12-22 16:48:48.335 system_profiler[15356:51322] Device PreExisted [00000001000002eb] Apple Paravirtual device
+Graphics/Displays:
+
+    Apple Paravirtualized Graphics Device:
+
+      Chipset Model: Apple Paravirtualized Graphics Device
+      Type: GPU
+      VRAM (Total): 64 MB
+      Vendor: Apple (0x106b)
+      Device ID: 0xeeee
+      Revision ID: 0x0000
+      Metal Support: Metal 2
+      Displays:
+        Display:
+          Resolution: 1920 x 1080 (1080p FHD - Full High Definition)
+          UI Looks like: 1920 x 1080 @ 30.00Hz
+          Framebuffer Depth: 24-Bit Color (ARGB8888)
+          Main Display: Yes
+          Mirror: Off
+          Online: Yes
+          Connection Type: Internal
+Intel(R) Core(TM) i7-8700B CPU @ 3.20GHz
+4
+16:48  up 16 mins, 1 user, load averages: 331.50 357.49 253.98
+
+> shot safari  [0.3 sn]
+444426 bayt
+> tree safari  [0.4 sn]
+2 | Safari |  |  | 0,0 393x852
+1 | dismiss popup | PopoverDismissRegion |  | 0,0 393x852
+1 |  | TipView |  | 63,571 320x199
+48 | View Bookmarks, Share Menu, and Open Tabs |  |  | 143,589 184x64
+48 | You can now view these items in the  menu.
+You can change this at any time in Safari settings. |  |  | 143,657 218x78
+1 | Vertical scroll bar, 1 page |  | 0% | 350,605 30x124
+1 | Vertical scroll bar, 1 page |  | 0% | 350,605 30x124
+9 | Close | xmark.circle.fill |  | 342,585 26x26
