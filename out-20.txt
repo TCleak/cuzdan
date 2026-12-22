@@ -1,0 +1,18 @@
+> xy 196 292  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot tutarkb  [0.4 sn]
+414297 bayt
+> type 85,5  [1.3 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot tutaryazi  [0.4 sn]
+415935 bayt
+> xy 370 455  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot kbkapandi  [0.2 sn]
+227556 bayt
