@@ -1,0 +1,38 @@
+> xy 368 257  [0.9 sn]
+tamam
+> app safari  [0.0 sn]
+durum 2
+> open https://tcleak.github.io/cuzdan/  [1.7 sn]
+tamam
+> wait 9  [9.0 sn]
+tamam
+> shot rehber  [1.9 sn]
+313813 bayt
+> tap MoreMenuButton  [4.4 sn]
+dokundu 9 'More' 311,770 48x48 (1 eşleşme)
+> wait 2  [2.1 sn]
+tamam
+> tap ShareButton  [5.9 sn]
+dokundu 9 'Share' 117,499 250x42 (1 eşleşme)
+> wait 7  [7.0 sn]
+tamam
+> xy 326 760  [1.5 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> xy 230 633  [1.4 sn]
+tamam
+> wait 7  [7.0 sn]
+tamam
+> xy 345 107  [2.1 sn]
+tamam
+> wait 6  [6.0 sn]
+tamam
+> shot ikinci  [6.1 sn]
+2364462 bayt
+> xy 60 309  [4.7 sn]
+tamam
+> wait 14  [14.0 sn]
+tamam
+> shot yeni1  [0.5 sn]
+156909 bayt
