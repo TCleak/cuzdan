@@ -6,7 +6,7 @@
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1);
   var standalone = nav.standalone === true || mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)');
   var DATA = 'cuzdan_v1', REV = 'cuzdan_rev', BKP = 'cuzdan_sonyedek';
-  var CZ = window.CZ = { v: '1.7', build: '5193290', ios: ios, standalone: standalone };
+  var CZ = window.CZ = { v: '1.7', build: '89e569a', ios: ios, standalone: standalone };
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   var set = function (k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } };
   var okData = function (s) { try { var o = JSON.parse(s || 'null'); return !!(o && Array.isArray(o.accounts) && Array.isArray(o.txs)); } catch (e) { return false; } };
@@ -116,7 +116,7 @@
   }
 
   /* ---------- İnternetsiz çalışma ve kendiliğinden güncelleme ---------- */
-  var busyUi = function () { return typing() || !!d.querySelector('#sheet.on,.qm,.cpop,#install'); };
+  var busyUi = function () { return typing() || !!d.querySelector('#sheet.on,.qm,.cpop'); };
   function sw() {
     if (!('serviceWorker' in nav)) return;
     var had = !!nav.serviceWorker.controller, moved = false, last = Date.now();
