@@ -1,0 +1,81 @@
+> xy 230 633  [1.2 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot addhome  [1.2 sn]
+642412 bayt
+> tree safari  [0.8 sn]
+2 | Safari |  |  | 0,0 393x852
+1 | dismiss popup | PopoverDismissRegion |  | 0,0 393x852
+1 |  | ActivityListView |  | 0,60 393x792
+1 |  | ShareSheet.RemoteContainerView |  | 0,60 393x792
+21 |  | Cüzdan |  | 0,9 393x118
+1 | Cüzdan | LP.CaptionBar.TopCaption |  | 106,27 211x18
+9 | Close | header.closeButton |  | 337,13 36x36
+1 | tcleak.github.io | LP.CaptionBar.BottomCaption |  | 106,45 211x19
+9 | Options  |  |  | 106,76 91x36
+48 | Options  |  |  | 118,84 67x20
+1 |  | shareSheet.activity.contentView |  | 0,0 393x792
+32 |  | activityCollectionView |  | 0,0 393x792
+75 | News | shareCell |  | 20,128 82x120
+48 | News | cellTitleLabel |  | 20,218 82x14
+48 | Apple Inc | cellTitleLabel |  | 20,218 32x30
+43 |  | activityImageView |  | 28,144 66x66
+75 | Reminders | shareCell |  | 110,128 82x120
+48 | Reminders | cellTitleLabel |  | 110,218 82x14
+48 | Apple Inc | cellTitleLabel |  | 110,218 32x30
+43 |  | activityImageView |  | 118,144 66x66
+75 | More | shareCell |  | 200,128 82x120
+48 | More | cellTitleLabel |  | 200,218 82x14
+48 | Apple Inc | cellTitleLabel |  | 200,218 32x30
+43 |  | activityImageView |  | 208,144 66x66
+75 | Copy | actionGroupCell |  | 20,250 82x136
+48 | Copy | cellTitleLabel |  | 20,340 82x14
+48 | Apple Inc | cellTitleLabel |  | 20,340 32x30
+43 | copy | activityImageView |  | 45,282 32x36
+75 | Add to Bookmarks | actionGroupCell |  | 110,250 82x136
+48 | Add to Bookmarks | cellTitleLabel |  | 110,340 82x30
+48 | Apple Inc | cellTitleLabel |  | 110,340 32x30
+43 | bookmark | activityImageView |  | 135,284 32x32
+75 | Add to Reading List | actionGroupCell |  | 200,250 82x136
+48 | Add to Reading List | cellTitleLabel |  | 200,340 82x30
+48 | Apple Inc | cellTitleLabel |  | 200,340 32x30
+43 | reading list | activityImageView |  | 225,290 32x21
+75 | View Less | actionGroupCell |  | 289,250 82x136
+48 | View Less | cellTitleLabel |  | 289,340 82x14
+48 | Apple Inc | cellTitleLabel |  | 289,340 32x30
+43 | go up | activityImageView |  | 314,291 32x17
+1 |  | collectionView.footerView |  | 27,249 337x1
+75 | Add Bookmark to… | actionGroupCell |  | 16,397 361x50
+1 |  | imageStackView |  | 32,406 32x32
+43 | bookmark | activityImageView |  | 32,404 32x35
+1 |  | titleStackView |  | 72,412 289x20
+48 | Add Bookmark to… | titleLabel |  | 72,412 289x20
+75 | Add to Favorites | actionGroupCell |  | 16,447 361x50
+1 |  | imageStackView |  | 32,456 32x32
+43 | favorite | activityImageView |  | 32,453 32x38
+1 |  | titleStackView |  | 72,462 289x20
+48 | Add to Favorites | titleLabel |  | 72,462 289x20
+75 | Find on Page | actionGroupCell |  | 16,497 361x50
+1 |  | imageStackView |  | 32,507 32x32
+43 | search document | activityImageView |  | 32,503 32x42
+1 |  | titleStackView |  | 72,512 289x20
+48 | Find on Page | titleLabel |  | 72,512 289x20
+75 | Add to Home Screen | actionGroupCell |  | 16,548 361x50
+1 |  | imageStackView |  | 32,557 32x32
+43 | Add to home screen | activityImageView |  | 32,555 32x35
+1 |  | titleStackView |  | 72,563 289x20
+48 | Add to Home Screen | titleLabel |  | 72,563 289x20
+75 | Markup | actionGroupCell |  | 16,618 361x50
+1 |  | imageStackView |  | 32,627 32x32
+43 | Markup | activityImageView |  | 32,625 32x37
+1 |  | titleStackView |  | 72,633 289x20
+48 | Markup | titleLabel |  | 72,633 289x20
+75 | Print | actionGroupCell |  | 16,668 361x50
+1 |  | imageStackView |  | 32,678 32x32
+43 | print | activityImageView |  | 32,675 32x38
+1 |  | titleStackView |  | 72,683 289x20
+48 | Print | titleLabel |  | 72,683 289x20
+1 |  | collectionView.footerEditView |  | 16,719 361x74
+9 | Edit Actions | editButton |  | 139,739 114x34
+48 | Edit Actions |  |  | 151,746 90x20
