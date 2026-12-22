@@ -1,0 +1,22 @@
+> drag 196 640 196 300 700  [18.3 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot kaydir  [3.8 sn]
+336889 bayt
+> drag 196 300 196 700 1200  [2.8 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> xy 293 160  [1.2 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot bos  [0.5 sn]
+559382 bayt
+> xy 197 713  [1.2 sn]
+tamam
+> wait 2  [2.1 sn]
+tamam
+> shot menu  [0.4 sn]
+363314 bayt
