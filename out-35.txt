@@ -1,0 +1,10 @@
+> sh xcrun simctl spawn $UDID log show --last 8m --info --style compact --predicate 'subsystem == "com.apple.WebKit" AND category == "ServiceWorker"' 2>&1 | cut -c1-330 | tail -60  [3.6 sn]
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-22 17:06:41.248 Df SafariViewService[20472:107dc] [com.apple.WebKit:ServiceWorker] WebContent[24116] Service worker throttleable state is set to 1
+2026-12-22 17:06:41.921 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:ServiceWorker] SWServer::removeContextConnection 25
+2026-12-22 17:06:41.923 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:ServiceWorker] 0x11309c4e0 - [webProcessIdentifier=5] NetworkConnectionToWebProcess::serviceWorkerServerToContextConnectionNoLongerNeeded: WebProcess no longer useful for running service workers
+2026-12-22 17:06:41.924 Df SafariViewService[20472:107dc] [com.apple.WebKit:ServiceWorker] WebContent[24116] SWContextManager::terminateWorker 38
+2026-12-22 17:06:41.951 Df SafariViewService[20472:107dc] [com.apple.WebKit:ServiceWorker] WebContent[24116] Service worker process is requested to stop all service workers (already stopped = 0)
+2026-12-22 17:07:16.673 E  com.apple.WebKit.Networking[21269:2adb5] [com.apple.WebKit:ServiceWorker] SWRegistrationDatabase::prepareDatabase failed to open database at '/Users/runner/Library/Developer/CoreSimulator/Devices/C6F1DC39-2D62-40EF-90E4-D80225EA02D8/data/Library/WebClips/50880054D2E343D4BA7BA434C2E82977.webclip/Storage
+
