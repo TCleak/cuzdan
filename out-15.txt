@@ -1,0 +1,6 @@
+> shot koyumenu2  [1.2 sn]
+328555 bayt
+> wait 3  [3.0 sn]
+tamam
+> shot koyumenu3  [0.5 sn]
+328555 bayt
