@@ -1,0 +1,112 @@
+> tap ShareButton  [1.3 sn]
+dokundu 9 'Share' 116,498 250x42 (1 eşleşme)
+> wait 4  [4.0 sn]
+tamam
+> shot share  [0.3 sn]
+311118 bayt
+> tree safari  [1.0 sn]
+2 | Safari |  |  | 0,0 393x852
+1 |  | SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=BA69FA80-2F60-4693-81BF-2D1957C34465&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false |  | 0,0 393x852
+1 |  | TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=C1F5075A-1D44-424F-8278-2B23CAB0554F&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=13703 |  | 0,0 393x852
+58 |  | WebView |  | 0,0 393x852
+1 | Cüzdan |  |  | 0,59 393x1898
+1 | banner |  |  | 16,59 361x58
+1 | Özet |  | 1 | 16,72 56x33
+48 | Özet |  | Özet | 16,72 56x33
+9 | Aralık 2026 |  |  | 193,73 96x32
+9 | Koyu temaya geç |  |  | 297,71 36x36
+9 | Ayarlar |  |  | 341,71 36x36
+48 | Örnek veri gösteriliyor. Burada yaptığın değişiklikler kaydedilmez. |  | Örnek veri gösteriliyor. Burada yaptığın değişiklikler kayde | 28,133 176x54
+9 | Kendi verimle başla |  |  | 222,143 143x34
+1 | main |  |  | 16,201 361x1652
+9 | Tutarları gizle |  |  | 328,214 36x36
+48 | Net varlık |  | Net varlık | 35,220 54x17
+48 | −₺3.215,99 |  | −₺3.215,99 | 35,236 165x42
+48 | Varlıklar |  | Varlıklar | 49,299 47x17
+48 | ₺98.032,50 |  | ₺98.032,50 | 35,316 87x22
+48 | Borçlar |  | Borçlar | 159,299 42x17
+48 | ₺101.248,49 |  | ₺101.248,49 | 145,316 97x22
+48 | Aralık 2026 |  | Aralık 2026 | 35,353 66x17
+48 | Gelir |  | Gelir | 83,389 26x16
+48 | +₺38.500,00 |  | +₺38.500,00 | 83,405 85x19
+48 | Gider |  | Gider | 248,389 30x16
+48 | −₺11.574,57 |  | −₺11.574,57 | 248,405 85x19
+1 | Bütçe görünümü |  |  | 31,479 331x40
+9 | Belirli |  |  | 34,482 109x34
+9 | Nakit |  |  | 142,482 109x34
+9 | Nakit + kart |  |  | 250,482 109x34
+48 | Aylık bütçe · 28.000 ₺ |  | Aylık bütçe · 28.000 ₺ | 31,541 124x17
+9 | Düzenle |  |  | 298,533 64x33
+48 | Bugün harcayabileceğin |  | Bugün harcayabileceğin | 31,572 134x17
+48 | ₺2.024,21 |  | ₺2.024,21 | 31,588 151x42
+48 | Yolunda |  | Yolunda | 310,574 44x16
+48 | Günlük ≈ ₺2.024,21 · 10 gün kaldı |  | Günlük ≈ ₺2.024,21 · 10 gün kaldı | 31,630 200x18
+43 | Harcanan 28 yüzde, beklenen 71 yüzde |  |  | 31,662 331x10
+48 | Harcanan ₺7.757,89 |  | Harcanan ₺7.757,89 | 31,680 60x35
+48 | Ay temposunun ₺12.113,08 altındasın |  | Ay temposunun ₺12.113,08 altındasın | 153,680 159x35
+9 | Bugün ₺2.024,21 Harcanan ₺0,00 |  |  | 31,728 105x89
+9 | Bu hafta ₺12.145,26 6 gün kaldı |  |  | 144,728 105x89
+9 | Bu ay ₺20.242,11 Ayın 22/31. günü |  |  | 257,728 105x89
+1 | SON HARCAMALAR Tümü |  | 2 | 16,854 361x27
+48 | SON HARCAMALAR |  | SON HARCAMALAR | 16,858 125x18
+9 | Tümü |  | 2 | 335,854 42x27
+9 | Haftalık market Market · Maaş hesabı · 21 Ara −₺642,90 |  |  | 17,890 359x63
+9 | Öğle yemeği Yeme-içme · Cüzdandaki nakit · 20 Ara −₺215,00 |  |  | 17,953 359x82
+9 | Mont Giyim · Ana kart · 19 Ara −₺1.850,00 |  |  | 17,1035 359x64
+9 | Yakıt Ulaşım ve yakıt · Ana kart · 18 Ara −₺780,00 |  |  | 17,1099 359x64
+9 | Dijital abonelikler Abonelikler · Alışveriş kartı · 17 Ara −₺389,99 |  |  | 17,1163 359x64
+48 | Harcamalar |  | Harcamalar | 31,1257 66x17
+48 | ₺11.574,57 |  | ₺11.574,57 | 31,1272 115x33
+1 | Grafik türü |  |  | 240,1257 122x32
+9 | Pasta |  |  | 242,1259 58x28
+9 | Liste |  |  | 302,1259 58x28
+48 | Aralık 2026 |  | Aralık 2026 | 31,1303 66x17
+43 | Harcama dağılımı: Market %24, Faturalar %11, Ulaşım ve yakıt %7, Sağlık %7, Giyim %16, Eğlence %5, Diğer %31 |  |  | 106,1333 181x180
+40 | Diğer ₺3.604,99 %31 |  | 0 | 31,1519 331x36
+40 | Market ₺2.722,90 %24 |  | 0 | 31,1555 331x37
+40 | Giyim ₺1.850,00 %16 |  | 0 | 31,1592 331x37
+40 | Faturalar ₺1.240,00 %11 |  | 0 | 31,1629 331x37
+40 | Sağlık ₺816,68 %7 |  | 0 | 31,1666 331x37
+40 | Ulaşım ve yakıt ₺780,00 %7 |  | 0 | 31,1703 331x37
+40 | Eğlence ₺560,00 %5 |  | 0 | 31,1740 331x37
+9 | Tüm işlemler |  |  | 17,1807 359x45
+1 | Ana gezinme, navigation |  |  | 14,683 365x61
+9 | Özet |  |  | 20,689 71x49
+9 | Hesaplar |  |  | 92,689 71x49
+1 | İşlem ekle |  |  | 169,686 55x55
+9 | Borçlar |  |  | 230,689 71x49
+9 | Bütçe |  |  | 302,689 72x49
+1 | application status |  |  | 182,608 29x18
+1 | Cüzdan'ı ana ekrana ekle, web dialog |  |  | 0,59 393x695
+1 | Cüzdan |  | 1 | 22,187 349x39
+48 | Cüzdan |  | Cüzdan | 22,187 112x39
+48 | Uygulama gibi kullanmak için ana ekranına ekle. |  | Uygulama gibi kullanmak için ana ekranına ekle. | 22,231 343x22
+48 | Paylaş'ı aç |  | Paylaş'ı aç | 93,296 81x22
+48 | Adres çubuğunun yanındaki düğmeye dokun (üç nokta ya da üç çizgi), sonra Paylaş'ı seç. Paylaş simgesi görünüyorsa doğrudan ona dokun. |  | Adres çubuğunun yanındaki düğmeye dokun (üç nokta ya da üç ç | 93,322 244x82
+48 | Ana Ekrana Ekle'yi seç |  | Ana Ekrana Ekle'yi seç | 93,437 172x22
+48 | Listede görmüyorsan aşağı kaydır ya da Daha Fazla'ya dokun. |  | Listede görmüyorsan aşağı kaydır ya da Daha Fazla'ya dokun. | 93,463 255x40
+48 | Ekle'ye dokun |  | Ekle'ye dokun | 93,536 107x22
+48 | Web Uygulaması Olarak Aç seçeneği açık kalsın. |  | Web Uygulaması Olarak Aç seçeneği açık kalsın. | 93,562 235x40
+48 | Sonra Safari'yi kapat, ana ekrandaki Cüzdan ikonundan gir. Kayıtlarını orada tutmaya başla, Safari'de girilenler ikona geçmez. |  | Sonra Safari'yi kapat, ana ekrandaki Cüzdan ikonundan gir. K | 22,639 300x61
+9 | Eklemeden örnek veriyle göz at |  |  | 77,725 239x45
+1 | Vertical scroll bar, 3 pages |  | 0% | 360,59 30x738
+1 | Horizontal scroll bar, 1 page |  | 0% | 55,819 283x30
+1 | Vertical scroll bar, 3 pages |  | 0% | 360,59 30x738
+1 | Horizontal scroll bar, 1 page |  | 0% | 55,819 283x30
+1 | Horizontal scroll bar, 1 page |  | 0% | 55,819 283x30
+1 | Horizontal scroll bar, 1 page |  | 0% | 55,819 283x30
+1 |  | CapsuleViewController |  | 0,0 393x852
+9 | Back | BackButton |  | 34,770 48x48
+1 |  | CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false |  | 90,770 213x48
+9 | Page Menu | PageFormatMenuButton |  | 94,774 40x40
+49 | Address | TabBarItemTitle | ‎tcleak.github.io | 136,784 120x20
+9 | refresh | ReloadButton |  | 272,783 17x21
+9 | More | MoreMenuButton |  | 311,770 48x48
+> drag 196 700 196 250 600  [2.9 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot share2  [1.6 sn]
+796030 bayt
+> has ~Home Screen  [0.6 sn]
+yok
