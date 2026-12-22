@@ -1608,8 +1608,10 @@
   function fitSheet() {
     const s = $('#sheet'), vv = window.visualViewport; if (!s || !vv) return;
     const kb = (CZ.ios ? window.innerHeight - vv.height : window.innerHeight - vv.height - vv.offsetTop) > 120; // sadece klavye gerçekten açıkken uygula, yoksa alt boşluk kalıyor
+    const pn = CZ.ios && !REDUCED && s.classList.contains('on') && !s.classList.contains('out') ? $('#sheet .panel') : null, was = s.style.height !== '', y0 = pn ? pn.getBoundingClientRect().top : 0;
     if (s.classList.contains('on') && kb) { s.style.top = vv.offsetTop + 'px'; s.style.height = vv.height + 'px'; s.style.bottom = 'auto'; }
     else { s.style.top = ''; s.style.height = ''; s.style.bottom = ''; }
+    if (pn && was !== (s.style.height !== '') && !pn.style.transform) { const dy = y0 - pn.getBoundingClientRect().top; if (Math.abs(dy) > 4) pn.animate([{ transform: 'translateY(' + dy + 'px)' }, { transform: 'none' }], { duration: 260, easing: 'cubic-bezier(.2,.9,.25,1)' }); }
   }
   if (window.visualViewport) { visualViewport.addEventListener('resize', fitSheet); visualViewport.addEventListener('scroll', fitSheet); }
   document.addEventListener('focusin', e => {

@@ -668,6 +668,8 @@ html.web .fld select{-webkit-appearance:none;appearance:none;padding-right:38px;
 /* Klavye açıkken pencerenin altından ve klavye çubuğunun arkasından sayfa görünmesin */
 html.web #sheet .panel::after,html.web #splash::after{content:"";position:absolute;left:0;right:0;top:100%;height:70vh;background:var(--surface);pointer-events:none}
 html.web #splash::after{background:var(--bg)}
+/* Klavye kapanırken pencere kısa süre aşağı kayıyor: üstünde aydınlık sayfa parlamasın */
+html.web #sheet .back{top:-100vh;bottom:-100vh}
 /* iOS, yan yana kayan Hesaplar/Kartlar alanının en altını birkaç piksel kırpıyor: içerik kenara değmesin */
 html.web .pane:not(.idle){padding-bottom:16px}
 /* iOS saatin arkasını, ekranın en üstündeki sabit öğenin rengine boyar: pencere açılınca bu ince şerit orayı da karartır */
