@@ -9,3 +9,4 @@
 16:42:25 bekliyor 6 dk | açılış:  | derleme: 
 16:43:26 bekliyor 7 dk | açılış:  | derleme:     /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applic
 16:44:27 bekliyor 8 dk | açılış:  | derleme: SwiftExplicitDependencyGeneratePcm x86_64 /tmp/dd/ModuleCache.noindex/UIKit-CSJQCGWLGNBD7UEF7K2YQQ766.pcm
+16:45:24 derleme bitti
