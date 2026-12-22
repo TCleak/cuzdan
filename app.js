@@ -830,7 +830,7 @@
   function greetWord(h) { return h >= 5 && h < 12 ? 'Günaydın' : h >= 12 && h < 18 ? 'İyi günler' : h >= 18 && h < 22 ? 'İyi akşamlar' : 'İyi geceler'; }
   function splashHide() {
     const sp = $('#splash'); if (!sp || sp.classList.contains('out') || sp.classList.contains('gone')) return;
-    clearTimeout(splashHide.t);
+    clearTimeout(splashHide.t); window.scrollTo(0, 0);
     if (REDUCED) { sp.classList.add('gone'); return; }
     sp.classList.add('out'); setTimeout(() => sp.classList.add('gone'), 340);
   }
@@ -1576,10 +1576,11 @@
   function layerPush(k) {
     if (LAYERS.indexOf(k) >= 0) return;
     if (k === 'tab') LAYERS.unshift(k); else LAYERS.push(k);
+    CZ.layers(LAYERS);
     clearTimeout(cleanT); if (!sentinel && !NATIVE_BACK) { try { history.pushState({ cz: 1 }, ''); sentinel = true; } catch (e) { /* geçmiş yok */ } }
   }
   function layerPop(k) {
-    const i = LAYERS.indexOf(k); if (i < 0) return; LAYERS.splice(i, 1);
+    const i = LAYERS.indexOf(k); if (i < 0) return; LAYERS.splice(i, 1); CZ.layers(LAYERS);
     if (!LAYERS.length && !NATIVE_BACK) { clearTimeout(cleanT); cleanT = setTimeout(() => { if (!LAYERS.length && sentinel) { sentinel = false; ignorePop = true; try { history.back(); } catch (e) { ignorePop = false; } } }, 90); }
   }
   function syncTabLayer() { if (UI.tab !== 'ozet') layerPush('tab'); else layerPop('tab'); }
@@ -1915,6 +1916,7 @@
       } else if (x.k === 'sheet') {
         const pn = $('#sheet .panel'), bk = $('#sheet .back');
         if (go) {
+          CZ.dim(0);
           const h = pn.offsetHeight + 20, ms = REDUCED ? 0 : Math.max(140, Math.min(260, 260 - x.v * 120));
           const a = pn.animate([{ transform: 'translateY(' + x.dy + 'px)' }, { transform: 'translateY(' + h + 'px)' }], { duration: ms, easing: 'ease-in', fill: 'forwards' });
           bk.animate([{ opacity: parseFloat(bk.style.opacity) || 1 }, { opacity: 0 }], { duration: ms, fill: 'forwards' });
@@ -1923,6 +1925,7 @@
       } else {
         const pn = $('.qm-panel'), bk = $('.qm-back'), xb = $('.qm-x');
         if (go) {
+          CZ.dim(0);
           const h = pn.offsetHeight + 140, ms = REDUCED ? 0 : 230;
           const a = pn.animate([{ transform: 'translateY(' + x.dy + 'px)' }, { transform: 'translateY(' + h + 'px)' }], { duration: ms, easing: 'ease-in', fill: 'forwards' });
           bk.animate([{ opacity: parseFloat(bk.style.opacity) || 1 }, { opacity: 0 }], { duration: ms, fill: 'forwards' });

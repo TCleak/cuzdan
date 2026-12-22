@@ -665,6 +665,14 @@ html.web [data-act]{cursor:pointer}
 html.web #sheet .pbody,html.web .cp-panel,html.web .cp-card,html.web .qm-panel{overscroll-behavior:none}
 html.web .fld select{-webkit-appearance:none;appearance:none;padding-right:38px;background-repeat:no-repeat;background-position:right 13px center;background-size:16px;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a93a3' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
+/* Klavye açıkken pencerenin altından ve klavye çubuğunun arkasından sayfa görünmesin */
+html.web #sheet .panel::after,html.web #splash::after{content:"";position:absolute;left:0;right:0;top:100%;height:70vh;background:var(--surface);pointer-events:none}
+html.web #splash::after{background:var(--bg)}
+/* iOS, yan yana kayan Hesaplar/Kartlar alanının en altını birkaç piksel kırpıyor: içerik kenara değmesin */
+html.web .pane:not(.idle){padding-bottom:16px}
+/* Pencere açılınca üst başlık yerinde kalsın; kaydırmayı html kilitliyor */
+html.web body.lock{overflow-y:visible}
+html.web:has(#splash:not(.gone):not(.out)){overflow:hidden}
 /* Alt menü: ana ekran çizgisine yakın dursun, üstüne binmesin */
 html.web .dock{bottom:max(10px,calc(env(safe-area-inset-bottom) - 12px))}
 /* Telefon yan çevrilince + menüsü iki sütun olsun, hepsi ekrana sığsın */
@@ -679,21 +687,23 @@ html.web .dock{bottom:max(10px,calc(env(safe-area-inset-bottom) - 12px))}
 
 /* Safari'de açılınca: ana ekrana ekleme anlatımı */
 #install{position:fixed;inset:0;z-index:200;background:var(--bg);color:var(--ink);overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;
-  padding:calc(34px + env(safe-area-inset-top)) 22px calc(28px + env(safe-area-inset-bottom))}
+  padding:calc(20px + env(safe-area-inset-top)) 22px calc(16px + env(safe-area-inset-bottom))}
 #install .in{max-width:420px;margin:0 auto;min-height:100%;display:flex;flex-direction:column}
-#install .logo{width:76px;height:76px;border-radius:18px;display:block;box-shadow:0 10px 26px color-mix(in srgb,var(--accent) 34%,transparent)}
-#install h1{font-size:32px;margin:20px 0 6px;letter-spacing:-.02em}
+#install .logo{width:68px;height:68px;border-radius:16px;display:block;box-shadow:0 10px 26px color-mix(in srgb,var(--accent) 34%,transparent)}
+#install h1{font-size:30px;margin:16px 0 4px;letter-spacing:-.02em}
 #install p{margin:0;font-size:16px;line-height:1.5;color:var(--muted)}
-#install ol{list-style:none;margin:26px 0 0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
-#install li{display:flex;gap:14px;align-items:flex-start;padding:16px}
+#install ol{list-style:none;margin:20px 0 0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+#install li{display:flex;gap:14px;align-items:flex-start;padding:14px 16px}
 #install li+li{border-top:1px solid var(--line)}
 #install li .g{flex:none;width:40px;height:40px;border-radius:12px;background:var(--soft);color:var(--accent);display:grid;place-items:center}
 #install li .g svg{width:22px;height:22px}
 #install li b{display:block;font-weight:600;font-size:16.5px;line-height:1.3}
 #install li span.t{display:block;margin-top:3px;font-size:14.5px;line-height:1.45;color:var(--muted)}
-#install .note{margin-top:18px;font-size:14.5px}
+#install .note{margin-top:14px;font-size:14.5px}
+#install .down{display:inline-grid;place-items:center;width:20px;height:20px;margin:0 1px;border-radius:50%;background:var(--soft);color:var(--ink);vertical-align:-4px}
+#install .down svg{width:13px;height:13px}
 #install .warn{margin:20px 0 0;padding:14px 16px;border-radius:16px;background:var(--soft);color:var(--ink);font-size:14.5px;line-height:1.45}
 #install .warn .btn{margin-top:10px}
-#install .go{margin-top:auto;padding-top:24px;text-align:center}
+#install .go{margin-top:auto;padding-top:8px;text-align:center}
 #install .go button{background:none;border:0;color:var(--accent);font-weight:500;font-size:15px;padding:12px}
 .welcome{margin-bottom:12px}

@@ -6,17 +6,30 @@
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1);
   var standalone = nav.standalone === true || mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)');
   var DATA = 'cuzdan_v1', REV = 'cuzdan_rev', BKP = 'cuzdan_sonyedek';
-  var CZ = window.CZ = { v: '1.7', build: '8d4f5a6', ios: ios, standalone: standalone };
+  var CZ = window.CZ = { v: '1.7', build: '036da6d', ios: ios, standalone: standalone };
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   var set = function (k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } };
   var okData = function (s) { try { var o = JSON.parse(s || 'null'); return !!(o && Array.isArray(o.accounts) && Array.isArray(o.txs)); } catch (e) { return false; } };
 
   /* ---------- Üst çubuğun (saat, pil) zemini seçili temayla aynı olsun ---------- */
-  CZ.theme = function (bg) {
-    var ms = d.querySelectorAll('meta[name="theme-color"]'), i;
+  var base = '#EBEEF2', dimmed = 0;
+  function paint() {
+    var ms = d.querySelectorAll('meta[name="theme-color"]'), i, bg = base;
+    if (dimmed && /^#[0-9a-f]{6}$/i.test(base)) { // karartılmış arka planla aynı ton
+      bg = '#' + [8, 12, 20].map(function (k, n) { var v = parseInt(base.substr(1 + n * 2, 2), 16); return ('0' + Math.round(v * (1 - dimmed) + k * dimmed).toString(16)).slice(-2); }).join('');
+    }
     for (i = 1; i < ms.length; i++) ms[i].remove();
     var m = ms[0]; if (!m) { m = d.createElement('meta'); m.name = 'theme-color'; d.head.appendChild(m); }
     m.removeAttribute('media'); if (m.content !== bg) m.content = bg;
+  }
+  CZ.theme = function (bg) { base = bg; paint(); };
+  /* Pencere ya da menü açıkken üst çubuk da sayfayla birlikte kararsın */
+  CZ.dim = function (a) { if (a !== dimmed) { dimmed = a; paint(); } };
+  var lockY = null;
+  CZ.layers = function (l) {
+    var has = function (k) { return l.indexOf(k) >= 0; }, open = has('sheet') || has('menu') || has('cpop');
+    if (open && lockY === null) lockY = window.scrollY; else if (!open) lockY = null;
+    CZ.dim(has('menu') ? 0.6 : open ? 0.5 : 0);
   };
 
   /* ---------- Kayıtların ikinci kopyası (IndexedDB): biri bozulur ya da eksik kalırsa diğerinden döner ---------- */
@@ -84,7 +97,7 @@
   var typing = function () { var a = d.activeElement; return !!(a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName)); };
   function settle() {
     if (typing()) return;
-    var y = window.scrollY, max = d.documentElement.scrollHeight - window.innerHeight;
+    var y = lockY === null ? window.scrollY : lockY, max = d.documentElement.scrollHeight - window.innerHeight;
     if (max < 1) { window.scrollTo(0, 0); return; }
     var k = y > 0 ? y - 1 : 1; window.scrollTo(0, k); window.scrollTo(0, y);
   }
@@ -114,17 +127,17 @@
   /* ---------- Safari'de açılınca: ana ekrana nasıl eklenir ---------- */
   var S = function (p) { return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>'; };
   var SHARE = S('<path d="M12 15V3.5M8 7l4-4 4 4"/><path d="M7.5 10.5H6A1.5 1.5 0 0 0 4.5 12v7A1.5 1.5 0 0 0 6 20.5h12a1.5 1.5 0 0 0 1.5-1.5v-7a1.5 1.5 0 0 0-1.5-1.5h-1.5"/>'),
-    ADD = S('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/>'), OK = S('<path d="M5 12.5l4.5 4.5L19 7.5"/>');
+    ADD = S('<rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8.5v7M8.5 12h7"/>'), OK = S('<path d="M5 12.5l4.5 4.5L19 7.5"/>'), DOWN = S('<path d="M6 9.5l6 6 6-6"/>');
   CZ.guide = function () {
     if (d.getElementById('install')) return;
     var inapp = ios && (!/Safari\//.test(ua) || /Instagram|FBA[NV]|FB_IAB|Line\/|Snapchat|TikTok|musical_ly/i.test(ua));
     var el = d.createElement('div'); el.id = 'install'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-label', 'Cüzdan\'ı ana ekrana ekle');
-    var h = '<div class="in"><img class="logo" src="icons/icon-180.png" alt="" width="76" height="76"><h1>Cüzdan</h1>';
+    var h = '<div class="in"><img class="logo" src="icons/icon-180.png" alt="" width="68" height="68"><h1>Cüzdan</h1>';
     if (ios) {
       h += '<p>Uygulama gibi kullanmak için ana ekranına ekle.</p>';
       if (inapp) h += '<div class="warn">Bu sayfa Safari\'de açılmamış. Adresi kopyala, Safari\'yi aç ve oraya yapıştır.<br><button class="btn" type="button" data-cz="copy">Adresi kopyala</button></div>';
       h += '<ol><li><span class="g">' + SHARE + '</span><div><b>Paylaş\'ı aç</b><span class="t">Adres çubuğunun yanındaki düğmeye dokun (üç nokta ya da üç çizgi), sonra Paylaş\'ı seç. Paylaş simgesi görünüyorsa doğrudan ona dokun.</span></div></li>' +
-        '<li><span class="g">' + ADD + '</span><div><b>Ana Ekrana Ekle\'yi seç</b><span class="t">Listede görmüyorsan aşağı kaydır ya da Daha Fazla\'ya dokun.</span></div></li>' +
+        '<li><span class="g">' + ADD + '</span><div><b>Ana Ekrana Ekle\'yi seç</b><span class="t">Görünmüyorsa alttaki sıranın sonundaki Daha Fazla\'ya <span class="down">' + DOWN + '</span> dokun, listede çıkar.</span></div></li>' +
         '<li><span class="g">' + OK + '</span><div><b>Ekle\'ye dokun</b><span class="t">Web Uygulaması Olarak Aç seçeneği açık kalsın.</span></div></li></ol>' +
         '<p class="note">Sonra Safari\'yi kapat, ana ekrandaki Cüzdan ikonundan gir. Kayıtlarını orada tutmaya başla, Safari\'de girilenler ikona geçmez.</p>';
     } else h += '<p>Bu adres iPhone için. iPhone\'da Safari ile açınca ana ekrana nasıl ekleneceği burada anlatılır.</p>';
