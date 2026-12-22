@@ -1,0 +1,22 @@
+> app web  [0.0 sn]
+durum 4
+> xy 196 507  [10.0 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot yenikb  [2.4 sn]
+363352 bayt
+> type Deniz  [12.6 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> xy 196 315  [6.4 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot yeniselam  [0.3 sn]
+576473 bayt
+> wait 5  [5.0 sn]
+tamam
+> shot yeniapp  [0.3 sn]
+576473 bayt
