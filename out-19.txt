@@ -1,0 +1,20 @@
+> xy 312 743  [0.9 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot kaydedildi  [0.3 sn]
+558633 bayt
+> xy 197 800  [1.1 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> xy 150 431  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> xy 196 787  [0.9 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot tekekran  [0.2 sn]
+215432 bayt
