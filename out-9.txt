@@ -1,0 +1,18 @@
+> drag 330 500 60 500 900  [4.2 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> xy 332 210  [2.3 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot launch  [7.8 sn]
+40365 bayt
+> wait 6  [6.0 sn]
+tamam
+> shot first  [1.6 sn]
+54874 bayt
+> app web  [0.0 sn]
+durum 4
+> tree web  [1.0 sn]
+2 | Web |  |  | 0,0 393x852
