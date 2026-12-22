@@ -6,3 +6,4 @@
 16:41:41 bekliyor 4 dk | açılış:  | derleme: 
 16:42:02 simülatör açıldı
 16:42:07 bekliyor 5 dk | açılış:  | derleme: 
+16:42:25 bekliyor 6 dk | açılış:  | derleme: 
