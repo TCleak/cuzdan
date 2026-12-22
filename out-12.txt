@@ -1,0 +1,10 @@
+> xy 196 315  [1.2 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot hosgeldin  [1.9 sn]
+161956 bayt
+> wait 4  [4.0 sn]
+tamam
+> shot app1  [0.3 sn]
+421621 bayt
