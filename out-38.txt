@@ -1,0 +1,44 @@
+> sh printf 'block return quick proto {tcp udp} from any to {185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153}\n' | sudo pfctl -ef - 2>&1 | tail -1; curl -sS -m 5 -o /dev/null -w '%{http_code}\n' https://tcleak.github.io/cuzdan/ 2>&1 | tail -1  [5.5 sn]
+pf enabled
+000
+
+> kill web  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> xy 332 210  [2.4 sn]
+tamam
+> wait 13  [13.0 sn]
+tamam
+> shot offA  [0.3 sn]
+527865 bayt
+> home  [0.5 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> xy 332 210  [4.5 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot offB  [0.3 sn]
+527865 bayt
+> kill web  [1.0 sn]
+tamam
+> wait 6  [6.0 sn]
+tamam
+> xy 332 210  [2.4 sn]
+tamam
+> wait 13  [13.0 sn]
+tamam
+> shot offC  [0.4 sn]
+527865 bayt
+> sh xcrun simctl spawn $UDID log show --last 2m --info --style compact --predicate '(process == "com.apple.WebKit.Networking" OR process == "SafariViewService") AND subsystem == "com.apple.WebKit"' 2>&1 | cut -c12-260 | grep -iE "already in use|Imported|failed to open|didFailLoading" | head -20  [4.7 sn]
+17:10:12.272 F  SafariViewService[20472:fc32] [com.apple.WebKit:Storage] GeneralStorageDirectory for session 5 is already in use by session 3
+17:10:13.611 E  com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::NetworkStorageManager path for session 5 is already in use by session 3
+17:10:13.663 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::importServiceWorkerRegistrations: Imported 1 registrations in 15 ms
+17:10:16.067 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:ServiceWorker] 0x11331c340 - SWServerJobQueue::scriptFetchFinished, script, certificate and imported scripts are matching for registrationID=81
+17:11:08.716 E  com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b44a0 - NetworkStorageManager::NetworkStorageManager path for session 6 is already in use by session 3
+17:11:08.814 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b44a0 - NetworkStorageManager::importServiceWorkerRegistrations: Imported 1 registrations in 11 ms
+17:11:43.511 E  com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::NetworkStorageManager path for session 7 is already in use by session 3
+17:11:43.568 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::importServiceWorkerRegistrations: Imported 1 registrations in 10 ms
+
