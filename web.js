@@ -6,7 +6,7 @@
   var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && nav.maxTouchPoints > 1);
   var standalone = nav.standalone === true || mm('(display-mode: standalone)') || mm('(display-mode: fullscreen)');
   var DATA = 'cuzdan_v1', REV = 'cuzdan_rev', BKP = 'cuzdan_sonyedek';
-  var CZ = window.CZ = { v: '1.7', build: '036da6d', ios: ios, standalone: standalone };
+  var CZ = window.CZ = { v: '1.7', build: 'aa0dfef', ios: ios, standalone: standalone };
   var get = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
   var set = function (k, v) { try { localStorage.setItem(k, v); return true; } catch (e) { return false; } };
   var okData = function (s) { try { var o = JSON.parse(s || 'null'); return !!(o && Array.isArray(o.accounts) && Array.isArray(o.txs)); } catch (e) { return false; } };
@@ -21,7 +21,18 @@
     for (i = 1; i < ms.length; i++) ms[i].remove();
     var m = ms[0]; if (!m) { m = d.createElement('meta'); m.name = 'theme-color'; d.head.appendChild(m); }
     m.removeAttribute('media'); if (m.content !== bg) m.content = bg;
+    if (ios) band(bg);
   }
+  var strip = null, stripT = null;
+  function place() { var v = window.visualViewport; if (strip) strip.style.top = (v && v.offsetTop > 0 ? v.offsetTop : 0) + 'px'; }
+  function band(bg) {
+    clearTimeout(stripT);
+    if (!dimmed) { if (strip) { strip.classList.remove('on'); stripT = setTimeout(function () { if (strip) { strip.remove(); strip = null; } }, 260); } return; }
+    if (!strip) { strip = d.createElement('div'); strip.id = 'topdim'; strip.setAttribute('aria-hidden', 'true'); d.body.appendChild(strip); void strip.offsetWidth; }
+    strip.style.background = bg; place(); strip.classList.add('on');
+  }
+  CZ.fade = function (v) { if (strip) { strip.style.transition = v === null ? '' : 'none'; strip.style.opacity = v === null ? '' : String(v); } };
+  if (ios && window.visualViewport) { visualViewport.addEventListener('resize', place); visualViewport.addEventListener('scroll', place); }
   CZ.theme = function (bg) { base = bg; paint(); };
   /* Pencere ya da menü açıkken üst çubuk da sayfayla birlikte kararsın */
   CZ.dim = function (a) { if (a !== dimmed) { dimmed = a; paint(); } };

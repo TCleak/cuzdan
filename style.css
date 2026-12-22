@@ -670,6 +670,9 @@ html.web #sheet .panel::after,html.web #splash::after{content:"";position:absolu
 html.web #splash::after{background:var(--bg)}
 /* iOS, yan yana kayan Hesaplar/Kartlar alanının en altını birkaç piksel kırpıyor: içerik kenara değmesin */
 html.web .pane:not(.idle){padding-bottom:16px}
+/* iOS saatin arkasını, ekranın en üstündeki sabit öğenin rengine boyar: pencere açılınca bu ince şerit orayı da karartır */
+#topdim{position:fixed;top:0;left:0;right:0;height:8px;z-index:60;pointer-events:none;opacity:0;transition:opacity .22s ease}
+#topdim.on{opacity:1}
 /* Pencere açılınca üst başlık yerinde kalsın; kaydırmayı html kilitliyor */
 html.web body.lock{overflow-y:visible}
 html.web:has(#splash:not(.gone):not(.out)){overflow:hidden}

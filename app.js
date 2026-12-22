@@ -1905,9 +1905,11 @@
       if (d.k === 'cp') { $('.cp-wrap', CP.root).style.transform = 'translateY(' + y + 'px)'; $('.cp-back', CP.root).style.opacity = String(1 - Math.min(1, y / 320) * .85); CP.dy = y; }
       else if (d.k === 'sheet') { $('#sheet .panel').style.transform = 'translateY(' + y + 'px)'; $('#sheet .back').style.opacity = String(1 - Math.min(1, y / 360)); }
       else { $('.qm-panel').style.transform = 'translateY(' + y + 'px)'; $('.qm-back').style.opacity = String(1 - Math.min(1, y / 360)); $('.qm-x').style.opacity = String(1 - Math.min(1, y / 200)); }
+      CZ.fade(1 - Math.min(1, y / 360));
     }, { passive: false });
     const end = () => {
       const x = d; d = null; if (!x || !x.on) return;
+      CZ.fade(null);
       const go = x.dy > 110 || x.v > 0.55;
       if (x.k === 'cp') {
         if (go) { cpopClose(); return; }
