@@ -1,0 +1,15 @@
+> sh nohup xcrun simctl io $UDID recordVideo --codec h264 --force /tmp/cz/v1.mp4 >/tmp/cz/v.log 2>&1 & echo $! >/tmp/cz/vpid; sleep 3; cat /tmp/cz/v.log  [3.5 sn]
+
+> drag 196 420 196 445 200 0.5  [2.0 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> drag 196 420 196 560 300 1.5  [3.1 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot cekildi  [1.0 sn]
+227556 bayt
+> sh kill -INT $(cat /tmp/cz/vpid); sleep 4; ls -la /tmp/cz/v1.mp4; mv /tmp/cz/v1.mp4 /tmp/cz/shots/21-v1.mp4  [4.6 sn]
+-rw-r--r--@ 1 runner  wheel  224593 Dec 22 17:00 /tmp/cz/v1.mp4
+
