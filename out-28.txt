@@ -1,0 +1,22 @@
+> xy 196 345  [0.8 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> type Ziraat  [1.2 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot ad  [0.8 sn]
+819312 bayt
+> xy 100 510  [0.9 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot acilis  [0.3 sn]
+791708 bayt
+> type 1500  [0.9 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot acilis2  [0.3 sn]
+794460 bayt
