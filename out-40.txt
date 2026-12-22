@@ -1,0 +1,30 @@
+> xy 61 471  [0.9 sn]
+tamam
+> wait 7  [7.0 sn]
+tamam
+> shot yedek  [0.9 sn]
+1137471 bayt
+> drag 196 560 196 840 1500  [3.9 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot yedek2  [0.4 sn]
+1006921 bayt
+> xy 127 800  [0.9 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot hesap  [0.4 sn]
+1006921 bayt
+> xy 196 397  [1.0 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot duzenle  [0.3 sn]
+298328 bayt
+> xy 196 345  [0.9 sn]
+tamam
+> wait 5  [5.0 sn]
+tamam
+> shot klavye  [0.3 sn]
+298328 bayt
