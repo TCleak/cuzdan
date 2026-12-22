@@ -1,0 +1,22 @@
+> shot off4  [0.2 sn]
+55323 bayt
+> wait 6  [6.0 sn]
+tamam
+> shot off5  [0.2 sn]
+55323 bayt
+> sh sudo pfctl -sr 2>/dev/null; ps aux | grep -iE "Web.app|WebContent|webapp" | grep -v grep | awk '{print $2,$3,$10,$11}' | cut -c1-200 | head; uptime  [0.8 sn]
+block drop quick inet proto tcp from any to 185.199.108.153
+block drop quick inet proto tcp from any to 185.199.109.153
+block drop quick inet proto tcp from any to 185.199.110.153
+block drop quick inet proto tcp from any to 185.199.111.153
+block drop quick inet proto udp from any to 185.199.108.153
+block drop quick inet proto udp from any to 185.199.109.153
+block drop quick inet proto udp from any to 185.199.110.153
+block drop quick inet proto udp from any to 185.199.111.153
+14792 0.0 0:03.70 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS
+13703 0.0 0:09.28 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS
+67535 0.0 0:03.01 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS
+67491 0.0 0:04.14 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS
+24193 0.0 0:04.52 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS
+17:07  up 35 mins, 1 user, load averages: 31.11 40.66 98.30
+
