@@ -1,0 +1,6 @@
+> xy 150 431  [1.0 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot gider  [0.2 sn]
+168226 bayt
