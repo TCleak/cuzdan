@@ -1,0 +1,28 @@
+> xy 73 457  [1.1 sn]
+tamam
+> xy 196 457  [1.4 sn]
+tamam
+> xy 196 505  [1.3 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot 125  [0.2 sn]
+171735 bayt
+> xy 290 741  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot kat  [0.2 sn]
+209695 bayt
+> xy 100 340  [0.8 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot hesap  [0.3 sn]
+209695 bayt
+> xy 196 330  [1.5 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot tarih  [0.3 sn]
+209695 bayt
