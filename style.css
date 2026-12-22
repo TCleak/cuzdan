@@ -667,6 +667,14 @@ html.web .fld select{-webkit-appearance:none;appearance:none;padding-right:38px;
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a93a3' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E")}
 /* Alt menü: ana ekran çizgisine yakın dursun, üstüne binmesin */
 html.web .dock{bottom:max(10px,calc(env(safe-area-inset-bottom) - 12px))}
+/* Telefon yan çevrilince + menüsü iki sütun olsun, hepsi ekrana sığsın */
+@media (max-height:520px){
+  html.web .qm-panel{display:grid;grid-template-columns:1fr 1fr;column-gap:14px;padding:12px 16px 8px;margin-bottom:10px}
+  html.web .qm-panel .grab,html.web .qm-panel h2{grid-column:1/-1}
+  html.web .qm-panel h2{margin:6px 0 4px 4px;font-size:18px}
+  html.web .qm-it{padding:6px 4px}
+  html.web .qm-x{width:50px;height:50px}
+}
 .verline{margin:22px 0 0;text-align:center;font-size:12px;color:var(--muted)}
 
 /* Safari'de açılınca: ana ekrana ekleme anlatımı */
