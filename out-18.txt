@@ -1,0 +1,12 @@
+> xy 56 363  [0.8 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot hesap  [0.3 sn]
+205932 bayt
+> xy 196 372  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot tarih  [0.2 sn]
+201024 bayt
