@@ -1,0 +1,26 @@
+> kill web  [1.0 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> app sb  [0.0 sn]
+durum 4
+> xy 332 210  [1.8 sn]
+tamam
+> wait 12  [12.0 sn]
+tamam
+> shot on1  [1.5 sn]
+154406 bayt
+> wait 5  [5.0 sn]
+tamam
+> shot on2  [0.4 sn]
+527865 bayt
+> sh xcrun simctl spawn $UDID log show --last 1m --info --style compact --predicate '(process == "com.apple.WebKit.Networking" OR process == "SafariViewService") AND subsystem == "com.apple.WebKit"' 2>&1 | cut -c12-260 | grep -iE "already in use|Imported|failed to open|destroySession|startWithServiceWorker|WebsiteDataStore::" | head -20; ps aux | grep -i "SafariViewService$" | grep -v grep | awk '{print $2,$9,$10}'  [2.9 sn]
+17:10:12.271 Df SafariViewService[20472:fc32] [com.apple.WebKit:Storage] 0x110266fc8 - WebsiteDataStore::WebsiteDataStore sessionID=5 identifier=null
+17:10:12.272 F  SafariViewService[20472:fc32] [com.apple.WebKit:Storage] GeneralStorageDirectory for session 5 is already in use by session 3
+17:10:12.653 Df SafariViewService[20472:fc32] [com.apple.WebKit:Storage] 0x11038ca98 - WebsiteDataStore::~WebsiteDataStore sessionID=4
+17:10:13.611 E  com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::NetworkStorageManager path for session 5 is already in use by session 3
+17:10:13.629 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x7ff8435e9948 - NetworkProcess::destroySession sessionID=4 identifier=null
+17:10:13.663 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:Storage] 0x1130b4630 - NetworkStorageManager::importServiceWorkerRegistrations: Imported 1 registrations in 15 ms
+17:10:16.067 Df com.apple.WebKit.Networking[21269:10477] [com.apple.WebKit:ServiceWorker] 0x11331c340 - SWServerJobQueue::scriptFetchFinished, script, certificate and imported scripts are matching for registrationID=81
+20472 4:50PM 0:37.22
+
