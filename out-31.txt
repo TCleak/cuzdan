@@ -1,0 +1,19 @@
+> sh printf 'block drop quick proto {tcp udp} from any to {185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153}\n' | sudo pfctl -ef - 2>&1 | tail -2; curl -sS -m 5 -o /dev/null -w '%{http_code}\n' https://tcleak.github.io/cuzdan/ 2>&1 | tail -1  [5.7 sn]
+ALTQ related functions disabled
+pf enabled
+000
+
+> xy 332 210  [1.7 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot off1  [0.5 sn]
+55214 bayt
+> wait 2  [2.0 sn]
+tamam
+> shot off2  [0.2 sn]
+54874 bayt
+> wait 5  [5.0 sn]
+tamam
+> shot off3  [0.2 sn]
+54874 bayt
