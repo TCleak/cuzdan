@@ -1,0 +1,40 @@
+> sh sudo pfctl -d 2>&1 | tail -1; curl -sS -m 5 https://tcleak.github.io/cuzdan/sw.js | head -3 | cut -c1-60  [0.8 sn]
+pf disabled
+/* Cüzdan: internetsiz çalışma. Her sürüm tek parça iner, do
+const V = '036da6d', C = 'cuzdan-' + V;
+const FILES = [["app.js", "d01a0f96779ef7eff8233d9527ab21c56
+
+> home  [0.5 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> xy 332 210  [4.4 sn]
+tamam
+> wait 14  [14.0 sn]
+tamam
+> home  [0.5 sn]
+tamam
+> wait 5  [5.0 sn]
+tamam
+> xy 332 210  [2.5 sn]
+tamam
+> wait 6  [6.0 sn]
+tamam
+> xy 360 89  [1.9 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> drag 196 700 196 60 3000  [1.4 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> drag 196 700 196 60 3000  [1.9 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> drag 196 700 196 60 3000  [1.8 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot surum  [0.3 sn]
+298328 bayt
