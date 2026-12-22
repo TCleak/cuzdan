@@ -1,0 +1,16 @@
+> xy 80 777  [0.8 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot eklendi  [0.2 sn]
+423011 bayt
+> home  [0.5 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> kill web  [1.1 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot ev  [0.3 sn]
+2350342 bayt
