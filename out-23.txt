@@ -1,0 +1,12 @@
+> xy 100 762  [0.8 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot kategori  [0.2 sn]
+397407 bayt
+> drag 196 300 196 520 500 1  [2.6 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot kategorikapandi  [0.2 sn]
+391971 bayt
