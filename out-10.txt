@@ -1,0 +1,6 @@
+> shot first2  [0.2 sn]
+156909 bayt
+> app web  [0.0 sn]
+durum 4
+> tree web  [0.3 sn]
+2 | Web |  |  | 0,0 393x852
