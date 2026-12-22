@@ -1,0 +1,26 @@
+> xy 196 509  [1.1 sn]
+tamam
+> shot o1  [1.2 sn]
+185905 bayt
+> shot o2  [1.1 sn]
+185905 bayt
+> shot o3  [0.9 sn]
+169312 bayt
+> wait 3  [3.0 sn]
+tamam
+> shot o4  [0.6 sn]
+169268 bayt
+> xy 351 508  [1.7 sn]
+tamam
+> shot k1  [1.1 sn]
+157470 bayt
+> shot k2  [0.9 sn]
+185905 bayt
+> shot k3  [0.6 sn]
+185905 bayt
+> shot k4  [0.4 sn]
+185905 bayt
+> wait 2  [2.0 sn]
+tamam
+> shot k5  [1.6 sn]
+185905 bayt
