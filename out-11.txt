@@ -1,0 +1,12 @@
+> xy 196 507  [0.9 sn]
+tamam
+> wait 4  [4.0 sn]
+tamam
+> shot kb  [0.9 sn]
+363199 bayt
+> type Ayse  [1.9 sn]
+tamam
+> wait 1  [1.0 sn]
+tamam
+> shot typed  [2.6 sn]
+368914 bayt
