@@ -1,0 +1,14 @@
+> shot hesapform2  [0.2 sn]
+175113 bayt
+> xy 350 160  [0.7 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> sh xcrun simctl io $UDID screenshot --type=png /tmp/cz/full.png >/dev/null 2>&1; cd /tmp/cz && python3 -c "print(1)"; sips -g pixelWidth -g pixelHeight full.png; sips -c 420 700 --cropOffset 560 0 full.png --out /tmp/cz/shots/26-crop.png >/dev/null; sips -g pixelHeight /tmp/cz/shots/26-crop.png; cp /tmp/cz/shots/26-crop.png /tmp/cz/shots/26-crop2.tif  [2.9 sn]
+1
+/private/tmp/cz/full.png
+  pixelWidth: 1179
+  pixelHeight: 2556
+/private/tmp/cz/shots/26-crop.png
+  pixelHeight: 420
+
