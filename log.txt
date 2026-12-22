@@ -2,3 +2,4 @@
 16:36:10 sürüm: com.apple.CoreSimulator.SimRuntime.iOS-26-5
 16:36:20 aygıt: C6F1DC39-2D62-40EF-90E4-D80225EA02D8
 16:37:38 bekliyor 1 dk | açılış:  | derleme: 
+16:38:26 bekliyor 2 dk | açılış:  | derleme: 
