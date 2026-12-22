@@ -12,3 +12,4 @@
 16:45:24 derleme bitti
 16:45:26 bekliyor 9 dk | açılış:  | derleme: 
 16:45:43 derlendi
+16:47:21 hazır
