@@ -1,0 +1,18 @@
+> drag 196 420 196 720 700  [1.4 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot kapandi  [0.2 sn]
+552311 bayt
+> xy 356 800  [0.8 sn]
+tamam
+> wait 3  [3.0 sn]
+tamam
+> shot butce  [0.2 sn]
+358917 bayt
+> drag 196 640 196 330 700  [1.5 sn]
+tamam
+> wait 2  [2.0 sn]
+tamam
+> shot butce2  [0.3 sn]
+391888 bayt
