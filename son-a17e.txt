@@ -1,0 +1,17 @@
+__pycache__
+cihaz.py
+eski.apk
+run.sh
+ui.py
+2
+  521       03:45 surfaceflinger
+  657       03:42 system_server
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+boşluklar [384, 832, '25px', '25px']
+kutu [192, 486.0083522796631, 2.8125, 832]
+klavye: mInputShown=true
+Failed to write while dumping service input_method: Broken pipe [529, 529.066650390625, 0] pencere alt kenarı 529
+geri 1 -> [832, True]
+geri 2 -> [True, False]
+geri 3 -> [False, False]
+[18 sn]
