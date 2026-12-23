@@ -1,3 +1,4 @@
 13:41:02 çekirdek: 4 bellek: 15 GB kvm: /dev/kvm
 13:41:47 kurulum bitti: % Unzipping... x86_64/vendor.img     [=======================================] 100% Unzipping... x86_64/vendor.img      
 13:42:40 açıldı: 16   Current WebView package (name, version): (com.google.android.webview, 134.0.6998.135)
+14:58:38 bitti
