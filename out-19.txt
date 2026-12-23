@@ -1,0 +1,15 @@
+Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 1875 2 sn
+1.7 kuruldu 14:05 şimdi 14:03:22 [('2026-12-23 14:05:00', '+1m14s0ms'), ('2026-12-23 19:00:00', '+1h0m0s0ms')]
+  başlat: Status: ok LaunchState: COLD TotalTime: 1062 1 sn
+1.7 uygulama yeniden açıldı 14:04:43 [('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-24 14:05:00', '+1h0m0s0ms')]
+Performing Streamed Install
+Success
+güncelleme sonrası alarmlar (uygulama açılmadan): [('2026-12-23 14:05:00', '+11s349ms'), ('2026-12-23 14:05:00', '+10m0s0ms'), ('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms')]
+  başlat: Status: ok LaunchState: WARM TotalTime: 1081 1 sn
+1.7.1 kuruldu 14:06 şimdi 14:05:00 [('2026-12-23 14:06:00', '+45s69ms'), ('2026-12-23 14:06:00', '+10m0s0ms'), ('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms')]
+  başlat: Status: ok LaunchState: COLD TotalTime: 1108 1 sn
+1.7.1 uygulama yeniden açıldı 14:05:43 [('2026-12-23 14:06:00', '+45s69ms'), ('2026-12-23 14:06:00', '+10m0s0ms'), ('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms')]
+14:06:33 
+[204 sn]
