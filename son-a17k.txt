@@ -1,0 +1,3 @@
+['Duvar kağıdı ve stil', "Widget'lar", 'Uygulamalar listesi', 'Ana ekran ayarları']
+True [("Widget'lar", '[390,169][690,249]'), ('Ara', '[28,328][1052,474]'), ("Favori kişiler widget'ı, 4 genişlik x 1 yükseklik", '[384,844][696,1047]'), ('Favori kişiler', '[475,923][696,969]'), ("Pikap widget'ı, 2 genişlik x 2 yükseklik", '[190,1601][379,1804]'), ('Pikap', '[281,1680][379,1726]'), ("İnsanlar ve evcil hayvanlar widget'ı, 2 genişlik x 2 yükseklik", '[562,1601][1030,1804]'), ('İnsanlar ve evcil hayvanlar', '[653,1680][1030,1726]'), ('Öne Çıkanlar', '[348,2136][571,2182]'), ('Göz at', '[686,2136][799,2182]')]
+[17 sn]
