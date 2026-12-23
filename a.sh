@@ -1,8 +1,8 @@
-# a17k
+# a17l
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-a=App(); a.connect(); a.click('.fab',1); a.ws.close()
-sh('input keyevent 3'); time.sleep(2); sh('input swipe 540 1250 540 1251 1200'); time.sleep(2); print([t[0] for t in texts()][:12])
-ok=tapt('Widget',w=4) ; print(ok,[t for t in texts()][:14]); shot(O+'/16a.png')
+sh('input tap 540 400'); time.sleep(2); sh('input text zdan'); time.sleep(3); sh('input keyevent 4'); time.sleep(1.5); T=texts(); print(T[:16]); r=[x for x in find('Cüzdan')]; print(r[:6])
+if r: sh(f'input tap {r[0][0]} {r[0][1]}'); time.sleep(3)
+print(texts()[:16]); shot(O+'/16b.png')
 P
