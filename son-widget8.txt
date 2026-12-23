@@ -1,0 +1,4 @@
+Performing Streamed Install
+Success
+[('', 'Widget Resize Frame for Cüzdan (büyük)', '[0,488][894,1157]')]
+[10 sn]
