@@ -1,0 +1,5 @@
+  başlat: Status: ok LaunchState: WARM TotalTime: 1038 1 sn
+  başlat: Status: ok LaunchState: HOT TotalTime: 314 0 sn
+uygulama ['rgb(12, 16, 23)', 'rgb(12, 16, 23)']
+açık telefonda ['rgb(235, 238, 242)', 'rgb(235, 238, 242)']
+[28 sn]
