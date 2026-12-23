@@ -1,0 +1,19 @@
+0
+Night mode: no
+1.7: Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 1637 2 sn
+ Gecko) Version/4.0 Chrome/149.0.7827.5 Mobile Safari/537.36
+  başlat: Status: ok LaunchState: COLD TotalTime: 1256 1 sn
+1.7 kayıt 60
+  başlat: Status: ok LaunchState: COLD TotalTime: 1391 1 sn
+  WebView 149: yazıldıktan 0.3 sn sonra öldürüldü -> KAYIP (None)
+  başlat: Status: ok LaunchState: COLD TotalTime: 1430 2 sn
+  WebView 149: yazıldıktan 1 sn sonra öldürüldü -> DURUYOR
+  başlat: Status: ok LaunchState: COLD TotalTime: 1511 2 sn
+  WebView 149: yazıldıktan 2 sn sonra öldürüldü -> DURUYOR
+1.7.1: Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: UNKNOWN (0) 0 sn
+1.7.1 kayıt [60, '1', '1']
+[112 sn]
