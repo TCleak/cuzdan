@@ -1,0 +1,16 @@
+Widgets:
+  [0] id=2
+    host=HostId{user:0, app:10181, hostId:1024, pkg:com.google.android.apps.nexuslauncher}
+    provider=ProviderId{user:0, app:10216, cmp:ComponentInfo{com.talha.cuzdan/com.talha.cuzdan.CuzdanWidget}}
+    host.callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@9476a78
+    views=android.widget.RemoteViews@6a91551
+    views_bitmap_memory=0
+ 
+Hosts:
+  [0] hostId=HostId{user:0, app:10181, hostId:1024, pkg:com.google.android.apps.nexuslauncher}
+    callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@9476a78
+    widgets.size=1 zombie=false
+ 
+Grants:
+[('w_root', '[52,556][826,1089]'), ('w_label', '[91,595][669,641]'), ('w_big', '[91,641][669,783]'), ('w_plus', '[669,595][787,713]'), ('w_recent', '[91,783][787,899]'), ('w_div', '[91,789][787,792]'), ('w_r1', '[91,800][787,868]'), ('w_r1n', '[91,808][471,865]'), ('w_r1d', '[494,820][581,862]'), ('w_r1a', '[609,808][787,865]'), ('w_r2', '[91,868][787,893]'), ('w_r2n', '[91,871][495,890]'), ('w_r2d', '[518,883][605,893]'), ('w_r2a', '[633,871][787,890]'), ('w_chip1', '[91,922][311,1044]'), ('w_c1l', '[116,939][232,981]'), ('w_c1v', '[116,981][286,1027]'), ('w_chip2', '[328,922][549,1050]'), ('w_c2l', '[353,939][492,981]'), ('w_c2v', '[353,981][521,1033]'), ('w_chip3', '[566,922][787,1040]'), ('w_c3l', '[591,939][696,981]'), ('w_c3v', '[591,981][761,1023]')]
+[2 sn]
