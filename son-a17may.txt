@@ -1,0 +1,16 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+tohum 11 süreç aynı ['  bash arg: --ignore-crashes', 'Events injected: 900', 'args: [-p, com.talha.cuzdan, -s, 11, --pct-syskeys, 0, --pct-appswitch, 0, --pct-touch, 62, --pct-motion, 28, --pct-nav, 0, --pct-majornav, 6, --pct-anyevent, 0, --pct-trackball, 0, --pct-rotation, 0, --pct-flip, 0, --pct-pinchzoom, 4, --throttle, 90, --ignore-crashes, 900]']
+  başlat: Status: ok LaunchState: HOT TotalTime: 539 1 sn
+  hatalar [] sekme Bütçe pencere False kilit  yana taşma False kayıt 61
+  çökme 0
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+tohum 12 süreç aynı ['  bash arg: --ignore-crashes', 'Events injected: 900', 'args: [-p, com.talha.cuzdan, -s, 12, --pct-syskeys, 0, --pct-appswitch, 0, --pct-touch, 62, --pct-motion, 28, --pct-nav, 0, --pct-majornav, 6, --pct-anyevent, 0, --pct-trackball, 0, --pct-rotation, 0, --pct-flip, 0, --pct-pinchzoom, 4, --throttle, 90, --ignore-crashes, 900]']
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  hatalar [] sekme Bütçe pencere True kilit lock yana taşma False kayıt 61
+  çökme 0
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+tohum 13 süreç aynı ['  bash arg: --ignore-crashes', 'Events injected: 900', 'args: [-p, com.talha.cuzdan, -s, 13, --pct-syskeys, 0, --pct-appswitch, 0, --pct-touch, 62, --pct-motion, 28, --pct-nav, 0, --pct-majornav, 6, --pct-anyevent, 0, --pct-trackball, 0, --pct-rotation, 0, --pct-flip, 0, --pct-pinchzoom, 4, --throttle, 90, --ignore-crashes, 900]']
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  hatalar [] sekme Hesaplar pencere True kilit lock yana taşma False kayıt 61
+  çökme 0
+[95 sn]
