@@ -1,0 +1,1 @@
+13:41:02 çekirdek: 4 bellek: 15 GB kvm: /dev/kvm
