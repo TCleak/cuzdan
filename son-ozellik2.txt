@@ -1,0 +1,43 @@
+Pkg.UserSrc=false
+Pkg.Revision=37.3.10
+Pkg.Path=emulator
+Pkg.Desc=Android Emulator
+Pkg.BuildId=16970787/usr/local/lib/android/sdk/emulator/lib/advancedFeatures.ini
+/usr/local/lib/android/sdk/emulator/lib/hardware-properties.ini
+# GLDMA-------------------------------------------------------------------------
+GLDMA = on
+# Enables DMA support for glMapBufferRange and glUnmapBuffer
+GLDMA2 = on
+GLDirectMem = off
+HostComposition = on
+# HasSharedSlotsHostMemoryAllocator---------------------------------------------
+# Host supports AddressSpaceSharedSlotsHostMemoryAllocatorContext
+HasSharedSlotsHostMemoryAllocator = on
+NOTICE.txt
+VerifiedBootParams.textproto
+advancedFeatures.ini
+build.prop
+data
+encryptionkey.img
+kernel-ranchu
+kernel_cmdline.txt
+package.xml
+ramdisk.img
+source.properties
+system.img
+vendor-build.prop
+vendor.img
+GLDMA = on
+GLDirectMem = on
+INFO         | Guest usage of host flag 'VulkanVirtualQueue' will be ignored.
+INFO         | Guest GLES Driver: Auto (ext controls)
+INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swiftshader
+WARNING      | Feature QuickbootFileBacked is disabled due to stability issues, if you really want that, the environment variable ANDROID_EMU_FORCE_QUICKBOOT_FILE_BACKED need to set to 1
+INFO         | startOpenglesRendererImpl: gpu info
+INFO         |   androidboot.opengles.version=196608
+INFO         |   androidboot.qemu.cpuvulkan.version=4202496
+restarting adbd as root
+/tmp/out/shots/x.png: PNG image data, 1080 x 2340, 8-bit/color RGBA, non-interlaced
+  521       00:37 surfaceflinger
+  657       00:34 system_server
+[46 sn]
