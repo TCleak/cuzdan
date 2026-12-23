@@ -1,0 +1,6 @@
+  başlat: Status: ok LaunchState: HOT TotalTime: 384 0 sn
+1.7.1 kuruldu 14:00 şimdi 13:58:05 ['2026-12-23 14:00:00.000 ', '2026-12-23 19:00:00.000']
+  başlat: Status: ok LaunchState: COLD TotalTime: 1134 1 sn
+1.7.1 35 sn kala uygulama yeniden açıldı 13:59:32 ['2026-12-23 14:00:00.000 ', '2026-12-23 19:00:00.000']
+1.7.1 bildirim -> GELMEDİ 14:00:25
+[150 sn]
