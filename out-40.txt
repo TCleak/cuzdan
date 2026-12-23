@@ -1,0 +1,6 @@
+süreç 6850
+True
+süreç 6850 topResumedActivity=ActivityRecord{202602112 u0 com.talha.cuzdan/.MainActivity t16}
+KAPALIYKEN bildirime dokununca + menüsü açıldı mı: True
+bildirim kalktı mı: True
+[13 sn]
