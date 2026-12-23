@@ -1,0 +1,4 @@
+['qm', '1', 'visible', 'flex', 'none', [0, 0, 384, 832], 'fab', 'lock', 'visible', True]
+<div class="qm" role="dialog" aria-modal="true" aria-label="Hızlı işlem"><div class="qm-back" data-act="menuClose"></div><div class="qm-panel"><div class="grab" aria-hidden="true"></div><h2>Hızlı İşlem</h2><button class="qm-it" style="--i:0" data-act="qmGo" data-v="income"><span class="qm-ic pos"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 7L7 17M15 17H7V9"></path></svg></span><span class="qm-t">Gelir ekle</span><span class="qm-ch"><svg class="ico"
+[['qitem', 'finished', 460, 'qm-it'], ['qitem', 'finished', 495, 'qm-it'], ['qitem', 'finished', 530, 'qm-it'], ['qitem', 'finished', 565, 'qm-it'], ['qitem', 'finished', 600, 'qm-it'], ['qitem', 'finished', 635, 'qm-it']]
+[2 sn]
