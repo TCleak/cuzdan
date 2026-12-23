@@ -1,0 +1,15 @@
+yes: standard output: Broken pipe
+yes: standard output: Broken pipe
+4/vendor.img     [=======================================] 100% Unzipping... x86_64/vendor.img      
+adb: unable to connect for root: closed
+1
+317
+  Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Physical size: 1080x2340
+Physical density: 450
+2
+ 13:47:32 up 1 min,  0 users,  load average: 26.69, 6.59, 2.20
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'Broadcasting: Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }'
+WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell am broadcast -a com.android.emulator.multidisplay.START -n com.android.emulator.multidisplay/.MultiDisplayServiceReceiver --user 0 ' failed: 'adb: device 'emulator-5554' not found'
+[107 sn]
