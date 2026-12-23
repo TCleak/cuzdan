@@ -1,0 +1,17 @@
+1.7: Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 1782 2 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1423 2 sn
+SON APK, 1.7 üstüne: Performing Streamed Install
+Success
+versionCode=15 minSdk=24 targetSdk=36     versionName=1.7.1
+  başlat: Status: ok LaunchState: UNKNOWN (0) 0 sn
+kayıt 60 -> 60 net varlık −₺236.207,14 -> −₺236.207,14 tema peach
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=qasave]
+Kaydet e basar basmaz uygulama öldürüldü
+  başlat: Status: ok LaunchState: COLD TotalTime: 1167 1 sn
+kayıt 61 son kayıt ['expense', 125, '2026-12-23']
+hata kaydı: 12-23 14:54:41.647  3262  3262 I adbd    : adbd service requested 'shell,v2,raw:logcat -d | grep -iE 'chromium.*(Uncaught|TypeError|ReferenceError)|FATAL EXCEPTION' | grep -i -E 'cuzdan|localhost' | tail -3'
+[63 sn]
