@@ -1,8 +1,8 @@
-# widget3
+# widget4
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-tapt('Clear text',w=1); sh('input text cuz'); time.sleep(2.5); sh('input keyevent 4'); time.sleep(1); print(texts()[:12]); r=find('Cüzdan'); print(r[:6])
-if r: sh(f'input tap {r[-1][0]} {r[-1][1]}'); time.sleep(2.5)
-shot(O+'/3c.png'); print(texts()[:30])
+sh('input tap 540 1950'); time.sleep(1.5); shot(O+'/3d.png'); print([t for t in texts() if 'dd' in t[0]]); ok=tapt('Add',w=3)
+if not ok: sh('input draganddrop 540 1950 540 900 2500'); time.sleep(3)
+shot(O+'/3e.png'); print(sh("dumpsys appwidget | grep -iE 'cuzdan' | head -8"))
 P
