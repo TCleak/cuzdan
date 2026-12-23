@@ -1,9 +1,13 @@
-# cokme2
-python3 - <<'P'
-from ui import *
-O=os.environ['OUT']
-W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
-def rend(): return sh("ps -A -o PID,NAME | grep -i 'sandboxed_process' | awk '{print $1}'").split()
-print(adb('install','-r','/tmp/cz/yeni.apk',t=300)); sh('input keyevent 82'); a=App(); a.start(); a.wait(W1); n0=a.js("JSON.parse(localStorage.cuzdan_v1).txs.length"); p0=pid(); a.click('nav.tabs button[data-v=borc]',.6); a.ws.close(); sh('logcat -c'); [sh('kill -9 '+x) for x in rend()]; time.sleep(1.2); shot(O+'/11a.png'); time.sleep(5); print('ÖNDEYKEN öldü -> süreç önce',p0,'sonra',pid() or 'YOK'); a.connect(); a.wait(W1); time.sleep(.8); print('yeniden açıldı, kayıt',n0,'->',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length"),a.js("document.querySelector('header h1').textContent")); shot(O+'/11b.png')
-a.click('.fab',.8); print('menü çalışıyor',a.js("!!document.querySelector('.qm')")); sh('input keyevent 4'); time.sleep(.8); print('geri tuşu çalışıyor',a.js("!document.querySelector('.qm')")); a.ws.close(); sh('input keyevent 3'); time.sleep(2); p1=pid(); [sh('kill -9 '+x) for x in rend()]; time.sleep(3); print('ARKADAYKEN öldü ->',p1,'->',pid() or 'kapandı'); a.start(); print('yeniden açılış',a.wait(W1))
-P
+# telefon17
+export ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}; export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"; export ANDROID_AVD_HOME=/tmp/avd
+adb emu kill >/dev/null 2>&1; sleep 3; pkill -9 -f qemu-system; rm -rf /tmp/avd/t2.avd /tmp/avd/t2.ini; yes | sdkmanager --uninstall "system-images;android-36;google_apis;x86_64" >/dev/null 2>&1
+IMG="system-images;android-37.2;google_apis;x86_64"; yes | sdkmanager --install "$IMG" >/tmp/sdk.log 2>&1; tail -c 100 /tmp/sdk.log | tr '\r\n' '  '; echo
+echo no | avdmanager create avd -n t3 -k "$IMG" -d pixel_7 --force >/tmp/avd.log 2>&1
+C=/tmp/avd/t3.avd/config.ini
+sed -i '/^hw.lcd\|^hw.ramSize\|^hw.keyboard\|^hw.cpu.ncore\|^disk.dataPartition\|^hw.gpu/d' $C
+printf 'hw.lcd.width=1080\nhw.lcd.height=2340\nhw.lcd.density=450\nhw.ramSize=5120\nhw.keyboard=no\nhw.cpu.ncore=4\ndisk.dataPartition.size=6G\nhw.gpu.enabled=yes\nhw.gpu.mode=swiftshader_indirect\n' >> $C
+nohup emulator -avd t3 -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -no-metrics -camera-back none -camera-front none >/tmp/emu.log 2>&1 &
+sleep 5; for i in $(seq 1 120); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done
+sleep 8; adb root; sleep 3; adb wait-for-device; sleep 5
+adb shell "getprop sys.boot_completed; service list | wc -l; dumpsys webviewupdate | grep 'Current WebView package'; wm size; wm density; settings get secure navigation_mode; settings put system screen_off_timeout 2147483647; svc power stayon true; uptime"
+adb logcat -d -b crash | grep -E "FATAL|surfaceflinger|Cmdline" | tail -5; tail -3 /tmp/emu.log
