@@ -1,7 +1,7 @@
-# hatirlat2
+# hatirlat3
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-print(sh('date +%T')); print(sh("dumpsys alarm | grep -B1 -A4 'com.talha.cuzdan/.ReminderReceiver' | head -40")); print(sh("cat /data/data/com.talha.cuzdan/shared_prefs/cuzdan_native.xml | grep -vE 'snap' "))
-print(sh("dumpsys notification --noredact | grep -E 'com.talha.cuzdan' | head -8")); print(sh("dumpsys usagestats | grep -m3 'package=com.talha.cuzdan'")[:300])
+print(sh('date +%T')); print(sh("dumpsys notification --noredact | grep -A40 'NotificationRecord.*com.talha.cuzdan' | grep -m4 -E 'android.title=|android.text=|when='"))
+print(sh("dumpsys alarm | grep -A2 'tag=.walarm.:com.talha.cuzdan/.ReminderReceiver' | grep origWhen")); sh('cmd statusbar expand-notifications'); time.sleep(1.5); shot(O+'/5a.png'); sh('cmd statusbar collapse')
 P
