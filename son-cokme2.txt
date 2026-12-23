@@ -1,0 +1,11 @@
+Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: WARM TotalTime: 2267 2 sn
+ÖNDEYKEN öldü -> süreç önce 3616 sonra 3616
+yeniden açıldı, kayıt 70 -> 70 Özet
+menü çalışıyor True
+geri tuşu çalışıyor True
+ARKADAYKEN öldü -> 3616 -> kapandı
+  başlat: Status: ok LaunchState: COLD TotalTime: 1131 1 sn
+yeniden açılış True
+[32 sn]
