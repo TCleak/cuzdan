@@ -1,9 +1,15 @@
-# ozellik2
-export ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}; export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"; export ANDROID_AVD_HOME=/tmp/avd
-cat $ANDROID_HOME/emulator/source.properties | head -5; ls $ANDROID_HOME/emulator/lib/*.ini; grep -hiE "dma|directmem|sharedslots|HostComposition" $ANDROID_HOME/emulator/lib/advancedFeatures.ini
-IMGD=$ANDROID_HOME/system-images/android-37.2/google_apis/x86_64; ls $IMGD | head -30; grep -hiE "dma|directmem|sharedslots" $IMGD/advancedFeatures.ini
-grep -iE "feature|gles|vulkan|dma" /tmp/emu.log | head -20
-nohup emulator -avd t3 -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -no-metrics -camera-back none -camera-front none -feature GLDirectMem,HasSharedSlotsHostMemoryAllocator,GLDMA,GLDMA2 >/tmp/emu.log 2>&1 &
-sleep 5; for i in $(seq 1 90); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done
-sleep 8; adb root; sleep 3; adb wait-for-device; sleep 4
-adb exec-out screencap -p > $OUT/x.png; file $OUT/x.png; adb logcat -d -b crash | grep -E "Abort message|Cmdline" | tail -5; adb shell "ps -A -o PID,ETIME,NAME | grep -E 'surfaceflinger|system_server'"
+# a17d
+adb shell "settings put system screen_off_timeout 2147483647; svc power stayon true; input keyevent 82; settings get secure navigation_mode; cmd uimode night no" 
+python3 - <<'P'
+from ui import *
+O=os.environ['OUT']; D=json.load(open('/tmp/cz/veri.json'))
+W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
+sh('pm uninstall com.talha.cuzdan'); print('1.7:',adb('install','-r','-g','eski.apk',t=300)); a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(1); print(a.js('navigator.userAgent')[-60:])
+def seed(): a.js("localStorage.setItem('cuzdan_name','Deneme');localStorage.setItem('cuzdan_permasked','1');localStorage.setItem('cuzdan_theme','dark');localStorage.setItem('cuzdan_v1',"+json.dumps(json.dumps(D))+")")
+seed(); time.sleep(70); a.ws.close(); sh('am force-stop com.talha.cuzdan'); a.start(); a.wait(W1); time.sleep(1); print('1.7 kayıt',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length")); shot(O+'/12a.png')
+# kaydetme gecikmesi (yeni WebView)
+for w in (0.3,1,2,4,8,16,32):
+    k='t'+str(w).replace('.','_'); a.js(f"localStorage.setItem('deneme','{k}')"); time.sleep(w); a.ws.close(); sh('kill -9 $(pidof com.talha.cuzdan)'); time.sleep(.6); a.start(); a.wait("document.readyState==='complete'"); g=a.js("localStorage.getItem('deneme')"); print(f'  WebView 149: yazıldıktan {w} sn sonra öldürüldü ->','DURUYOR' if g==k else f'KAYIP ({g})')
+    if g==k and w>=2: break
+a.ws.close(); print('1.7.1:',adb('install','-r','/tmp/cz/yeni.apk',t=300)); a.start(); a.wait(W1); time.sleep(1); print('1.7.1 kayıt',a.js("[JSON.parse(localStorage.cuzdan_v1).txs.length,localStorage.cuzdan_no,CuzdanKasa.no()]")); shot(O+'/12b.png')
+P
