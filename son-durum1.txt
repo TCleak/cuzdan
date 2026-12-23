@@ -1,0 +1,33 @@
+1
+ 13:45:29 up 3 min,  0 users,  load average: 25.54, 11.09, 4.28
+86
+root         12798     1   15217204 212004 do_sys_poll         0 S zygote64
+system       12879 12798   17939568 157268 0                   0 R system_server
+
+cmd: Can't find service: window
+cmd: Can't find service: window
+cmd: Can't find service: settings
+12-23 13:45:28.251 12741 12741 F DEBUG   :     rax 0000000000000000  rbx 0000000000002a27  rcx 00007fd5f4cc9ce4  rdx 0000000000000006
+12-23 13:45:28.251 12741 12741 F DEBUG   :     r8  00007fd35563ee00  r9  00007fd35563ee00  r10 00007fd35563edc0  r11 0000000000000207
+12-23 13:45:28.251 12741 12741 F DEBUG   :     r12 00007fd356428010  r13 00007a48b7883000  r14 0000000000002a4e  r15 00007fd4ca015050
+12-23 13:45:28.251 12741 12741 F DEBUG   :     rdi 0000000000002a27  rsi 0000000000002a4e
+12-23 13:45:28.251 12741 12741 F DEBUG   :     rbp 00007fd35563ee60  rsp 00007fd35563edc0  rip 00007fd5f4cc9ce4  err 0000000000000000
+12-23 13:45:28.252 12741 12741 F DEBUG   : 13 total frames
+12-23 13:45:28.252 12741 12741 F DEBUG   : backtrace:
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #00 pc 000000000006fce4  /apex/com.android.runtime/lib64/bionic/libc.so (abort+196) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #01 pc 000000000000c20d  /system/lib64/liblog.so (__android_log_default_aborter+13) (BuildId: 1ede74e8a5b47c21d626471f510606de)
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #02 pc 000000000000c37b  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: 1ede74e8a5b47c21d626471f510606de)
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #03 pc 00000000000057b1  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+449) (BuildId
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #04 pc 00000000000053c2  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, uns
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #05 pc 000000000004c29f  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, 
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #06 pc 0000000000034a54  /system/lib64/libui.so (android::GraphicBufferMapper::lock(native_handle const*, long, android::Rect const&, android::base::un
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #07 pc 00000000000346ee  /system/lib64/libui.so (android::GraphicBuffer::lockAsync(unsigned long, unsigned long, android::Rect const&, void**, int, int
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #08 pc 0000000000034573  /system/lib64/libui.so (android::GraphicBuffer::lock(unsigned int, void**, int*, int*)+67) (BuildId: 96dec685e3aab7e663a4caac6
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #09 pc 000000000027056a  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+2154) (BuildId: 371b22f867ec7afc32531c12281b6cc9)
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #10 pc 00000000004bcea7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn210000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thre
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #11 pc 0000000000080daf  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (B
+12-23 13:45:28.252 12741 12741 F DEBUG   :       #12 pc 00000000000734fd  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+61) (BuildId: 3f8afd2a8485f380e843af6d787a9af4)
+               total        used        free      shared  buff/cache   available
+Mem:           15983        7462         909          45        8003        8521
+ 13:45:30 up 4 min,  0 user,  load average: 5.38, 2.74, 1.12
+[1 sn]
