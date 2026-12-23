@@ -1,0 +1,6 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+kuruldu 14:30 şimdi 14:29:17 [('2026-12-23 14:30:00', '+10m0s0ms'), ('2026-12-23 14:30:00', '+33s60ms'), ('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms')]
+bildirim 34 sn sonra -> android.title=String (Cüzdan)                 android.text=String (Bugün henüz harcama eklemedin. Eklemeyi unutma.)
+[('Cüzdan', '[248,632][363,678]'), ('Cüzdan', '[248,694][990,747]'), ('Bugün henüz harcama eklemedin. Eklemeyi unutma.', '[248,770][990,879]')]
+bağlanılamadı Remote end closed connection without response
+[187 sn]
