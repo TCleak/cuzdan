@@ -1,0 +1,19 @@
+yes: standard output: Broken pipe
+yes: standard output: Broken pipe
+4/vendor.img     [=======================================] 100% Unzipping... x86_64/vendor.img      
+1
+336
+  Current WebView package (name, version): (com.google.android.webview, 149.0.7827.5)
+Physical size: 1080x2340
+Physical density: 450
+2
+ 14:19:43 up 1 min,  0 users,  load average: 10.11, 2.71, 0.92
+12-23 14:19:30.319  3378  3378 F DEBUG   : pid: 1733, ppid: 1, tid: 1784, name: RegionSampling  >>> /system/bin/surfaceflinger <<<
+12-23 14:19:30.319  3378  3378 F DEBUG   :       #09 pc 000000000038348e  /system/bin/surfaceflinger (android::RegionSamplingThread::sampleBuffer(android::sp<android::GraphicBuffer> const&, android::Point const&, std::__1::vector<android::RegionSamplingThread::Descriptor, std::__1::allocator<android::RegionSamplingThread::Descriptor>> const&)+78) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-23 14:19:30.319  3378  3378 F DEBUG   :       #10 pc 0000000000382d2c  /system/bin/surfaceflinger (android::RegionSamplingThread::threadMain()+1660) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-23 14:19:30.319  3378  3378 F DEBUG   :       #11 pc 0000000000579bf7  /system/bin/surfaceflinger (void* std::__1::__thread_proxy[abi:nn220000]<std::__1::tuple<std::__1::unique_ptr<std::__1::__thread_struct, std::__1::default_delete<std::__1::__thread_struct>>, android::RegionSamplingThread::RegionSamplingThread(android::SurfaceFlinger&, android::RegionSamplingThread::TimingTunables const&)::$_2>>(void*) (.__uniq.22835156453571511455795338659787558893)+39) (BuildId: da157d0c68158e3a12253b5faca40d3a)
+12-23 14:19:39.520  4336  4391 E AndroidRuntime: FATAL EXCEPTION: BG Thread #2
+USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | Boot completed in 55446 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+[129 sn]
