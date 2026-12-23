@@ -1,0 +1,19 @@
+Widgets:
+  [0] id=2
+    host=AppWidgetServiceImpl$HostId[uid=10198, hostId=1025, packageName=com.google.android.apps.nexuslauncher]
+    provider=AppWidgetServiceImpl$ProviderId[uid=10149, componentName=ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.apps.gsa.staticplugins.searchwidget.GoogleSearchWidgetProvider}, profile=UserHandle{0}]
+    host.callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@59130
+    views=android.widget.RemoteViews@fbba1a9
+    views_bitmap_memory=0
+ 
+Hosts:
+  [0] hostId=AppWidgetServiceImpl$HostId[uid=10198, hostId=1025, packageName=com.google.android.apps.nexuslauncher]
+    callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@59130
+    widgets.size=1 zombie=false
+  [1] hostId=AppWidgetServiceImpl$HostId[uid=10198, hostId=1024, packageName=com.google.android.apps.nexuslauncher]
+    callbacks=com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy@80687eb
+    widgets.size=0 zombie=false
+ 
+Grants:
+['Bir bakışta', '23 Ara Çar', 'Gmail', 'Fotoğraflar', 'YouTube', 'Ana ekran', 'Telefon', 'Mesajlar', 'Chrome', 'Cüzdan', 'Google', 'Google arama', 'Google uygulaması', 'Sesli arama', 'Kamera ile arama']
+[9 sn]
