@@ -1,0 +1,20 @@
+16
+userdebug
+Can't find service: webviewupdate
+cmd: Can't find service: window
+cmd: Can't find service: window
+cmd: Can't find service: settings
+kur 1.7: Performing Streamed Install
+adb: failed to install eski.apk: cmd: Can't find service: package
+Can't find service: package
+  başlat: cmd: Can't find service: activity 0 sn
+Traceback (most recent call last):
+  File "<stdin>", line 6, in <module>
+  File "/home/runner/work/cuzdan/cuzdan/sim/cihaz.py", line 16, in start
+    print('  başlat:',sh(f'am start -W -n {PK}/.MainActivity{extra} | grep -E "TotalTime|LaunchState|Status"',t=180).replace('\n',' '),f'{time.time()-t:.0f} sn'); return s.connect(wait)
+                                                                                                                                                                          ^^^^^^^^^^^^^^^
+  File "/home/runner/work/cuzdan/cuzdan/sim/cihaz.py", line 28, in connect
+    raise SystemExit('bağlanılamadı '+str(err))
+                                          ^^^
+UnboundLocalError: cannot access local variable 'err' where it is not associated with a value
+[62 sn]
