@@ -1,15 +1,17 @@
-# a17d
-adb shell "settings put system screen_off_timeout 2147483647; svc power stayon true; input keyevent 82; settings get secure navigation_mode; cmd uimode night no" 
+# a17e
+ls; adb shell "cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.gestural; sleep 4; settings get secure navigation_mode; ps -A -o PID,ETIME,NAME | grep -E 'surfaceflinger|system_server'"
 python3 - <<'P'
 from ui import *
-O=os.environ['OUT']; D=json.load(open('/tmp/cz/veri.json'))
+O=os.environ['OUT']
 W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
-sh('pm uninstall com.talha.cuzdan'); print('1.7:',adb('install','-r','-g','eski.apk',t=300)); a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(1); print(a.js('navigator.userAgent')[-60:])
-def seed(): a.js("localStorage.setItem('cuzdan_name','Deneme');localStorage.setItem('cuzdan_permasked','1');localStorage.setItem('cuzdan_theme','dark');localStorage.setItem('cuzdan_v1',"+json.dumps(json.dumps(D))+")")
-seed(); time.sleep(70); a.ws.close(); sh('am force-stop com.talha.cuzdan'); a.start(); a.wait(W1); time.sleep(1); print('1.7 kayıt',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length")); shot(O+'/12a.png')
-# kaydetme gecikmesi (yeni WebView)
-for w in (0.3,1,2,4,8,16,32):
-    k='t'+str(w).replace('.','_'); a.js(f"localStorage.setItem('deneme','{k}')"); time.sleep(w); a.ws.close(); sh('kill -9 $(pidof com.talha.cuzdan)'); time.sleep(.6); a.start(); a.wait("document.readyState==='complete'"); g=a.js("localStorage.getItem('deneme')"); print(f'  WebView 149: yazıldıktan {w} sn sonra öldürüldü ->','DURUYOR' if g==k else f'KAYIP ({g})')
-    if g==k and w>=2: break
-a.ws.close(); print('1.7.1:',adb('install','-r','/tmp/cz/yeni.apk',t=300)); a.start(); a.wait(W1); time.sleep(1); print('1.7.1 kayıt',a.js("[JSON.parse(localStorage.cuzdan_v1).txs.length,localStorage.cuzdan_no,CuzdanKasa.no()]")); shot(O+'/12b.png')
+def ac(a): a.start(); a.wait(W1); time.sleep(.7)
+def tema(a,t):
+    a.js(f"(()=>{{const b=document.createElement('button');b.dataset.act='setTheme';b.dataset.v='{t}';document.body.appendChild(b);b.click();b.remove()}})()"); time.sleep(1.6)
+INS="(()=>{const d=document.createElement('div');d.style.cssText='position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)';document.body.appendChild(d);const c=getComputedStyle(d);const r=[innerWidth,innerHeight,c.paddingTop,c.paddingBottom];d.remove();return r})()"
+a=App(); ac(a); tema(a,'dark'); print('boşluklar',a.js(INS)); shot(O+'/13a.png'); tema(a,'peach'); shot(O+'/13b.png')
+a.click('.fab',.7); a.click('.qm-it[data-v=text]',1.0); r=a.js("(()=>{const r=document.querySelector('#qt_text').getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2,devicePixelRatio,innerHeight]})()"); print('kutu',r)
+sh(f'input tap {int(r[0]*r[2])} {int(r[1]*r[2])}'); time.sleep(2.5); print('klavye:',sh("dumpsys input_method | grep -m1 -oE 'mInputShown=[a-z]*'"),a.js('[innerHeight,visualViewport.height,scrollY]'),'pencere alt kenarı',a.js("Math.round(document.querySelector('#sheet .panel').getBoundingClientRect().bottom)")); shot(O+'/13c.png')
+sh('input keyevent 4'); time.sleep(1.5); print('geri 1 ->',a.js("[innerHeight,document.querySelector('#sheet').classList.contains('on')]")); shot(O+'/13d.png')
+sh('input keyevent 4'); time.sleep(1.2); print('geri 2 ->',a.js("[!!document.querySelector('.qm'),document.querySelector('#sheet').classList.contains('on')]"))
+sh('input keyevent 4'); time.sleep(1.2); print('geri 3 ->',a.js("[!!document.querySelector('.qm'),document.querySelector('#sheet').classList.contains('on')]")); a.ws.close()
 P
