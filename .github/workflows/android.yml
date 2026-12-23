@@ -1,0 +1,15 @@
+# Geçici: Cüzdan APK'sını sanal Android telefonda dener.
+name: Android testi
+on:
+  push:
+    branches: [ios-test]
+permissions:
+  contents: write
+jobs:
+  sim:
+    runs-on: ubuntu-24.04
+    continue-on-error: true
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v5
+      - run: bash sim/run.sh || true
