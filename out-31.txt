@@ -1,0 +1,38 @@
+ 5077       03:06 surfaceflinger
+ 9532       01:39 system_server
+12201       01:04 com.talha.cuzdan
+1
+0
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #33 pc 0000000000202264  /apex/com.android.art/lib64/libart.so (art_quick_invoke_stub+756) (BuildId: 449c426f2c834473d8225fb8014e781e)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #34 pc 0000000000459b83  /apex/com.android.art/lib64/libart.so (art::ArtMethod::Invoke(art::Thread*, unsigned int*, unsigned int, art::JValue*, char const*)+243) (BuildId:
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #35 pc 0000000000920e9f  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallback(void*)+1599) (BuildId: 449c426f2c834473d8225fb8014e781e)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #36 pc 0000000000920858  /apex/com.android.art/lib64/libart.so (art::Thread::CreateCallbackWithUffdGc(void*)+8) (BuildId: 449c426f2c834473d8225fb8014e781e)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #37 pc 00000000000937df  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*) (.__uniq.67847048707805468364044055584648682506)+63) (BuildId: a22f4ef36936
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #38 pc 000000000008574d  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+45) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-23 14:21:16.254  9395  9395 F DEBUG   : 
+12-23 14:21:16.254  9395  9395 F DEBUG   : Note: To display stack pointer information, use the pbtombstone tool:
+12-23 14:21:16.254  9395  9395 F DEBUG   :         pbtombstone --display-sp tombstone_XX.pb
+12-23 14:21:16.539  6307  6519 E AndroidRuntime: FATAL EXCEPTION: GoogleApiHandler
+12-23 14:21:16.539  6307  6519 E AndroidRuntime: Process: com.google.android.gms, PID: 6307
+12-23 14:21:16.539  6307  6519 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-23 14:21:16.611  5452  5514 E AndroidRuntime: FATAL EXCEPTION: SysUiBg
+12-23 14:21:16.611  5452  5514 E AndroidRuntime: Process: com.android.systemui, PID: 5452
+12-23 14:21:16.611  5452  5514 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-23 14:21:16.925  6565  6700 E AndroidRuntime: FATAL EXCEPTION: GoogleApiHandler
+12-23 14:21:16.925  6565  6700 E AndroidRuntime: Process: com.google.android.apps.wellbeing, PID: 6565
+12-23 14:21:16.925  6565  6700 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: FATAL EXCEPTION: BG Thread #0
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: Process: com.google.android.dialer, PID: 10461
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: java.lang.IllegalStateException: WorkManager can't be accessed from direct boot, because credential encrypted storage isn't accessible.
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: Don't access or initialize WorkManager from directBootAware components. See https://developer.android.com/training/articles/direct-boot
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at gtb.run(PG:1002)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at gtg.run(PG:106)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at aaxk.run(PG:7)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at ahwl.run(PG:44)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at aadg.run(PG:576)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at gmy.run(PG:270)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at java.lang.Thread.run(Thread.java:1571)
+12-23 14:21:27.838 10461 10522 E AndroidRuntime: 	at aayn.run(PG:61)
+17
+
+[0 sn]
