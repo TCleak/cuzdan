@@ -1,0 +1,8 @@
+14:07:47 when=1798034805073/1798034805073
+                android.text=String (Bugün henüz harcama eklemedin. Eklemeyi unutma.)
+Performing Streamed Install
+Success
+min=(64001x28161)   minResize=(64001x28161) updatePeriodMillis=1800000 resizeMode=3 widgetCategory=1 autoAdvanceViewId=-1 initialLayout=#7f0b002d initialKeyguardLayout=#0   zombie=false
+    min=(28161x28161)   minResize=(28161x28161) updatePeriodMillis=1800000 resizeMode=0 widgetCategory=1 autoAdvanceViewId=-1 initialLayout=#7f0b002e initialKeyguardLayout=#0   zombie=false
+    widgets.size=1 zombie=false
+[5 sn]
