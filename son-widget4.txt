@@ -1,0 +1,5 @@
+[('Add', '[433,2105][646,2240]')]
+[34] provider ProviderId{user:0, app:10216, cmp:ComponentInfo{com.talha.cuzdan/com.talha.cuzdan.CuzdanWidget}}
+  [35] provider ProviderId{user:0, app:10216, cmp:ComponentInfo{com.talha.cuzdan/com.talha.cuzdan.CuzdanWidgetSmall}}
+    provider=ProviderId{user:0, app:10216, cmp:ComponentInfo{com.talha.cuzdan/com.talha.cuzdan.CuzdanWidget}}
+[9 sn]
