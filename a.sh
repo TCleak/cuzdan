@@ -1,7 +1,7 @@
-# widget6
+# widget7
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-print(sh('date +%T'),sh("dumpsys notification --noredact | grep -A40 'NotificationRecord.*com.talha.cuzdan' | grep -m2 -E 'android.text=|when='"))
-print(adb('install','-r','/tmp/cz/yeni.apk',t=300)); sh('input keyevent 3'); time.sleep(3); shot(O+'/6b.png'); print(sh("dumpsys appwidget | grep -A12 'ProviderId.*CuzdanWidget}' | grep -iE 'options|bundle|size' | head -4"))
+s=sh("dumpsys appwidget"); i=s.find('Widgets:'); print(s[i:i+1500]); 
+r=[n for n in dump().iter('node') if 'cuzdan' in (n.get('resource-id') or '')]; print([(n.get('resource-id').split('/')[-1],n.get('bounds')) for n in r])
 P
