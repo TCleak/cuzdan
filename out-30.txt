@@ -1,0 +1,31 @@
+0
+ 5077       00:19 surfaceflinger
+ 5145       00:19 system_server
+ 5077       00:39 surfaceflinger
+ 5145       00:39 system_server
+      topResumedActivity=ActivityRecord{88478894 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t2}
+Failed to write while dumping service activity: Broken pipe
+1.7: Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 2929 3 sn
+ Gecko) Version/4.0 Chrome/149.0.7827.5 Mobile Safari/537.36
+  başlat: Status: ok LaunchState: COLD TotalTime: 2451 3 sn
+1.7 [384, 832, '25px', '48px']
+1.7.1: Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: WARM TotalTime: 2363 2 sn
+Traceback (most recent call last):
+  File "<stdin>", line 7, in <module>
+  File "/home/runner/work/cuzdan/cuzdan/sim/cihaz.py", line 30, in js
+    s.i+=1; s.ws.send(json.dumps({'id':s.i,'method':'Runtime.evaluate','params':{'expression':x,'returnByValue':True,'awaitPromise':aw}}))
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.12/site-packages/websocket/_core.py", line 338, in send
+    return self.send_frame(frame)
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.12/site-packages/websocket/_core.py", line 378, in send_frame
+    bytes_sent = self._send(data)
+                 ^^^^^^^^^^^^^^^^
+  File "/home/runner/.local/lib/python3.12/site-packages/websocket/_core.py", line 636, in _send
+    raise WebSocketConnectionClosedException("socket is already closed.")
+websocket._exceptions.WebSocketConnectionClosedException: socket is already closed.
+[158 sn]
