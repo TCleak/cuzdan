@@ -1,0 +1,7 @@
+14:02:47
+when=1798034559905/1798034559905
+                android.title=String (Cüzdan)
+                android.text=String (Bugün henüz harcama eklemedin. Eklemeyi unutma.)
+type=RTC_WAKEUP origWhen=2026-12-23 19:00:00.000 window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x20
+      type=RTC_WAKEUP origWhen=2026-12-24 14:00:00.000 window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x20
+[2 sn]
