@@ -1,12 +1,4 @@
-# a17c
-adb logcat -d -b crash | grep -E "F DEBUG   : (pid|signal|Abort|Cmdline|      #0[0-5])" | tail -12 | cut -c1-260
-python3 - <<'P'
-from ui import *
-O=os.environ['OUT']; D=json.load(open('/tmp/cz/veri.json'))
-W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
-sh('input keyevent 82'); print('sürüm:',sh("dumpsys package com.talha.cuzdan | grep -m1 versionName"))
-a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(2)
-print('WebView',a.js('navigator.userAgent')[-60:],'kayıt',a.js("(JSON.parse(localStorage.cuzdan_v1||'{\"txs\":[]}').txs||[]).length"),a.js("[localStorage.cuzdan_no||'-',window.CuzdanKasa?CuzdanKasa.no():'kasa yok',localStorage.cuzdan_theme||'-']"))
-shot(O+'/12b.png')
-P
-adb shell "ps -A -o PID,ETIME,NAME | grep -E 'surfaceflinger|system_server|talha'"
+# ozellik
+export ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}; export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"; export ANDROID_AVD_HOME=/tmp/avd
+grep -rn -i "readcolorbuffer\|ReadColor" $ANDROID_HOME/emulator/lib/advancedFeatures*.ini | head; strings -n 8 $ANDROID_HOME/emulator/qemu/linux-x86_64/qemu-system-x86_64-headless | grep -i "color.\?buffer.\?dma" | head; emulator -version | head -2
+adb emu kill >/dev/null 2>&1; sleep 4; pkill -9 -f qemu-system; sleep 1
