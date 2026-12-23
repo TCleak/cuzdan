@@ -1,22 +1,14 @@
-# a17son
+# a17may
 python3 - <<'P'
 from ui import *
-O=os.environ['OUT']; D=json.load(open('/tmp/cz/veri.json'))
+O=os.environ['OUT']
 W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
-sh('pm uninstall com.talha.cuzdan'); print('1.7:',adb('install','-r','-g','eski.apk',t=300)); a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(1)
-a.js("localStorage.setItem('cuzdan_name','Deneme');localStorage.setItem('cuzdan_permasked','1');localStorage.setItem('cuzdan_theme','peach');localStorage.setItem('cuzdan_v1',"+json.dumps(json.dumps(D))+")"); time.sleep(3); a.ws.close(); sh('am force-stop com.talha.cuzdan'); a.start(); a.wait(W1); time.sleep(1); n0=a.js("JSON.parse(localStorage.cuzdan_v1).txs.length"); t0=a.js("document.querySelector('.hero .big').textContent"); a.ws.close()
-print('SON APK, 1.7 üstüne:',adb('install','-r','/tmp/cz/yeni.apk',t=300)); print(sh('dumpsys package com.talha.cuzdan | grep -E "versionName|versionCode"').replace('\n',' ')); a.start(); a.wait(W1); time.sleep(1.2); print('kayıt',n0,'->',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length"),'net varlık',t0,'->',a.js("document.querySelector('.hero .big').textContent"),'tema',a.js("document.documentElement.dataset.theme||localStorage.cuzdan_theme")); shot(O+'/19a.png')
-# parmakla gider ekle: gerçek dokunuş
-def tik(q,w=.9):
-    r=a.js(f"(()=>{{const e=[...document.querySelectorAll({json.dumps(q)})].filter(x=>x.offsetParent||getComputedStyle(x).position==='fixed')[0];if(!e)return null;const r=e.getBoundingClientRect();return [(r.left+r.width/2)*devicePixelRatio,(r.top+r.height/2)*devicePixelRatio]}})()")
-    if not r: print('  yok:',q); return False
-    sh(f'input tap {int(r[0])} {int(r[1])}'); time.sleep(w); return True
-tik('.fab',1.2); tik('.qm-it[data-v=expense]',1.3)
-for k in ('1','2','5'): tik(f'[data-act=np][data-v="{k}"]',.35)
-shot(O+'/19b.png'); tik('[data-act=wzNext]',1.2); tik('[data-act=wzPick]',1.2); shot(O+'/19c.png')
-for i in range(4):
-    if a.js("[...document.querySelectorAll('[data-act=qasave]')].some(e=>e.offsetParent)"): break
-    tik('[data-act=wzNext]',1.2)
-tik('[data-act=qasave]',0); a.ws.close(); sh('kill -9 $(pidof com.talha.cuzdan)'); print('Kaydet e basar basmaz uygulama öldürüldü'); time.sleep(1.5); a.start(); a.wait(W1); time.sleep(1); print('kayıt',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length"),'son kayıt',a.js("(()=>{const t=JSON.parse(localStorage.cuzdan_v1).txs.slice(-1)[0];return [t.kind,t.amount,t.date]})()")); shot(O+'/19d.png')
-a.click('nav.tabs button[data-v=hesap]',1.2) or a.click('nav.tabs button:nth-of-type(2)',1.2); a.click('nav.tabs button[data-v=borc]',1.2); a.click('nav.tabs button[data-v=butce]',1.2); print('hata kaydı:',sh("logcat -d | grep -iE 'chromium.*(Uncaught|TypeError|ReferenceError)|FATAL EXCEPTION' | grep -i -E 'cuzdan|localhost' | tail -3") or 'yok')
+for sd in (11,12,13):
+    a=App(); a.start(); a.wait(W1); time.sleep(.5); p0=pid(); a.js("window.__h=[];addEventListener('error',e=>__h.push(String(e.message)+' '+((e.error&&e.error.stack)||'').split('\\n')[1]));addEventListener('unhandledrejection',e=>__h.push('söz '+String(e.reason)));0"); a.ws.close(); sh('logcat -c')
+    r=sh(f'monkey -p com.talha.cuzdan -s {sd} --pct-syskeys 0 --pct-appswitch 0 --pct-touch 62 --pct-motion 28 --pct-nav 0 --pct-majornav 6 --pct-anyevent 0 --pct-trackball 0 --pct-rotation 0 --pct-flip 0 --pct-pinchzoom 4 --throttle 90 --ignore-crashes 900',t=400); time.sleep(1.5)
+    p1=pid(); print('tohum',sd,'süreç aynı' if p0==p1 else f'SÜREÇ DEĞİŞTİ {p0}->{p1}',[l for l in r.split('\n') if 'inject' in l or 'crash' in l.lower() or 'dropped' in l.lower()][:3])
+    a=App(); a.start(); 
+    try: print('  hatalar',a.js("window.__h||'sayfa yenilenmiş'"),'sekme',a.js("document.querySelector('header h1')&&document.querySelector('header h1').textContent"),'pencere',a.js("document.querySelector('#sheet').classList.contains('on')"),'kilit',a.js("document.body.className"),'yana taşma',a.js("document.documentElement.scrollWidth>innerWidth+1"),'kayıt',a.js("(JSON.parse(localStorage.cuzdan_v1||'{}').txs||[]).length"))
+    except Exception as e: print('  okunamadı',str(e)[:100])
+    print('  çökme',sh("logcat -d -b crash | grep -c 'com.talha.cuzdan'")); shot(O+f'/20_{sd}.png'); a.ws.close()
 P
