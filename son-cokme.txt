@@ -1,0 +1,17 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+süreç 11387 çizim süreçleri 1179   474 webview_zygote
+ 3920   474 com.google.android.webview:webview_service
+ 4110   474 com.google.android.webview:webview_apk
+ 4751  1179 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+11426  1179 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+ÖNDEYKEN çizim süreci öldü -> süreç YOK tivity t6}
+Failed to write while dumping service activity: Broken pipe
+12-23 14:13:44.754   675  1204 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 4751) has died: cch+45 CEM 
+12-23 14:13:44.757   675  2434 I ActivityManager: Process com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 (pid 11426) has died: fg +1 BTOP
+12-23 14:13:44.760 11387 11387 E chromium: [ERROR:aw_browser_terminator.cc(113)] Render process (11426) kill (OOM or update) wasn't handed by all associated webviews, killing application.
+12-23 14:13:44.770   675   690 I A
+  başlat: Status: ok LaunchState: COLD TotalTime: 1072 1 sn
+ARKADAYKEN öldü -> önce 11656 sonra YOK
+yeniden başlatma sonrası (uygulama açılmadan) süreç: 1889
+[('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms'), ('2026-12-24 14:06:00', '+10m0s0ms'), ('2026-12-24 14:06:00', '+1h0m0s0ms')]
+[68 sn]
