@@ -1,0 +1,10 @@
+  başlat: Status: ok LaunchState: COLD TotalTime: 1176 1 sn
+widget + (kapalıyken) -> menü açık mı: True
+widget + (arka planda, menü zaten açıkken) -> [1, True]
+yarım pencere açıkken widget + -> [1, False]
+yan: [784, 332, 391, 0]
+dik: [384, 760, True]
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+yazı 1,3: [0, '19.5px', 59.92222213745117]
+sayı tuşları sığıyor mu (taşma): 16
+[49 sn]
