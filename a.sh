@@ -1,4 +1,4 @@
-# hatirlat3
+# hatirlat4
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
