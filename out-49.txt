@@ -1,0 +1,8 @@
+[(540, 1953, '|Cüzdan (küçük)', [403, 1930, 677, 1976]), (540, 1953, 'Cüzdan (küçük)|', [403, 1930, 677, 1976])]
+[(540, 1997, "|Cüzdan (küçük) widget'ı ekle", [434, 1930, 646, 2065])]
+cüzdan widget sayısı 2
+yeniden başlatma sonrası süreç (uygulama açılmadı): 2149
+[('2026-12-23 19:00:00', '+1h0m0s0ms'), ('2026-12-23 19:00:00', '+10m0s0ms'), ('2026-12-24 14:30:00', '+1h0m0s0ms'), ('2026-12-24 14:30:00', '+10m0s0ms')]
+  başlat: Status: ok LaunchState: WARM TotalTime: 1491 2 sn
+kayıt [60, '12', '12']
+[110 sn]
