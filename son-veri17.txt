@@ -1,0 +1,6 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+[384, 760, 2.8125, 'cap', True, False]
+süreç 3867
+  başlat: Status: ok LaunchState: COLD TotalTime: 2465 3 sn
+kayıt 60
+[24 sn]
