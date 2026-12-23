@@ -1,0 +1,23 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+1.7 kayıt: [64, None]
+güncelle: Performing Streamed Install
+Success
+versionName=1.7.1
+  başlat: Status: ok LaunchState: WARM TotalTime: 2290 3 sn
+1.7.1 kayıt: [64, '1', True, '1']
+-rw------- 1 u0_a216 u0_a216 13515 2026-12-23 13:52 kasa.json
+-rw------- 1 u0_a216 u0_a216    24 2026-12-23 13:52 profileInstalled
+-rw------- 1 u0_a216 u0_a216     8 2026-12-23 13:52 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1253 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1132 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1142 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1316 1 sn
+0.0 sn, 1 harcama (64+1) -> [65, 500] duruyor
+0.0 sn, 1 harcama (65+1) -> [66, 510] duruyor
+0.1 sn, 1 harcama (66+1) -> [67, 520] duruyor
+0.0 sn, 3 harcama (67+3) -> [70, 532] duruyor
+[72 sn]
