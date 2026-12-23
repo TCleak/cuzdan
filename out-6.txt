@@ -1,0 +1,15 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+başta [60, 101.61]
+eklendi: 61 / Kaydedildi
+eklendi: 62 / Kaydedildi
+  başlat: Status: ok LaunchState: COLD TotalTime: 1350 1 sn
+111 ve 222 eklendi, 2 sn sonra öldürüldü -> açılışta son: [62, 222]
+eklendi: 63 / Kaydedildi
+eklendi: 64 / Kaydedildi
+durum lastRssTime=-38s624ms rssProcState=20 rssStatType=0 nextRssTime=+17m32s370ms
+    procStateMemTracker: best=4 () / pending state=4 highest=4 1.0x
+    curProcState=15 mRepProcState=15 setProcState=15 lastStateTime=-18s467ms
+Failed to write while dumping service activity: Broken pipe
+  başlat: Status: ok LaunchState: COLD TotalTime: 1176 1 sn
+333 ve 444 eklendi, ana ekran, 20 sn sonra öldürüldü -> açılışta son: [64, 444]
+[67 sn]
