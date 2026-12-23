@@ -1,0 +1,53 @@
+14:00:40
+RTC_WAKEUP #1: Alarm{a72a1 type 0 origWhen 1798034400000 whenElapsed 851182 com.talha.cuzdan}
+      tag=*walarm*:com.talha.cuzdan/.ReminderReceiver
+      type=RTC_WAKEUP origWhen=2026-12-23 14:00:00.000 window=+3m56s789ms repeatInterval=0 count=0 flags=0x20
+      policyWhenElapsed: requester=-41s5ms app_standby=-5m56s724ms device_idle=-- battery_saver=-7s568ms
+      whenElapsed=-7s568ms maxWhenElapsed=+3m15s784ms
+      operation=PendingIntent{ce60cc6: PendingIntentRecord{cfbf487 com.talha.cuzdan broadcastIntent}}
+--
+    RTC_WAKEUP #18: Alarm{3ff13fe type 0 origWhen 1798052400000 whenElapsed 18817745 com.talha.cuzdan}
+      tag=*walarm*:com.talha.cuzdan/.ReminderReceiver
+      type=RTC_WAKEUP origWhen=2026-12-23 19:00:00.000 window=+1h0m0s0ms repeatInterval=0 count=0 flags=0x20
+      policyWhenElapsed: requester=+4h59m18s995ms app_standby=-5m56s724ms device_idle=-- battery_saver=-7s568ms
+      whenElapsed=+4h59m18s995ms maxWhenElapsed=+5h59m18s995ms
+      operation=PendingIntent{27175f: PendingIntentRecord{c3e15ac com.talha.cuzdan broadcastIntent}}
+--
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=+4h59m18s995ms app_standby=-6m18s689ms device_idle=-- battery_saver=-5m56s728ms
+      #2: Reason=alarm_cancelled elapsed=-5m56s729ms rtc=2026-12-23 13:54:44.276
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=-41s5ms app_standby=-6m18s689ms device_idle=-- battery_saver=-5m57s20ms
+      #3: Reason=alarm_cancelled elapsed=-6m18s689ms rtc=2026-12-23 13:54:22.316
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=+4h59m18s996ms app_standby=-6m19s276ms device_idle=-- battery_saver=-6m19s276ms
+      #4: Reason=alarm_cancelled elapsed=-6m18s689ms rtc=2026-12-23 13:54:22.315
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=-41s5ms app_standby=-6m19s277ms device_idle=-- battery_saver=-6m19s277ms
+      #5: Reason=alarm_cancelled elapsed=-6m19s277ms rtc=2026-12-23 13:54:21.728
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=+4h59m18s996ms app_standby=-8m15s245ms device_idle=-- battery_saver=-6m20s277ms
+      #6: Reason=alarm_cancelled elapsed=-6m19s278ms rtc=2026-12-23 13:54:21.727
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver 
+          policyWhenElapsed: requester=-41s5ms app_standby=-8m15s247ms device_idle=-- battery_saver=-6m20s277ms
+      #7: Reason=alarm_cancelled elapsed=-8m15s246ms rtc=2026-12-23 13:52:25.759
+        Snapshot:
+          type=RTC_WAKEUP tag=*walarm*:com.talha.cuzdan/.ReminderReceiver
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <string name="rem_t1">14:00</string>
+    <string name="rem_t2">19:00</string>
+    <string name="theme">peach</string>
+    <boolean name="rem_on" value="true" />
+    <string name="last_add">2026-01-01</string>
+</map>
+AppSettings: com.talha.cuzdan (10216) importance=DEFAULT userSet=false
+time="2026-12-23 13:47:51" type=STANDBY_BUCKET_CHANGED package=com.talha.cuzdan standbyBucket=10 reason=u-si flags=0x0 
+    time="2026-12-23 13:47:51" type=ACTIVITY_RESUMED package=com.talha.cuzdan class=com.talha.cuzdan.MainActivity instanceId=32576130 taskRootPackage=com.talha.cuzdan taskRootClass
+[0 sn]
