@@ -1,13 +1,13 @@
-# telefon17
-export ANDROID_HOME=${ANDROID_HOME:-/usr/local/lib/android/sdk}; export PATH="$ANDROID_HOME/platform-tools:$ANDROID_HOME/emulator:$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"; export ANDROID_AVD_HOME=/tmp/avd
-adb emu kill >/dev/null 2>&1; sleep 3; pkill -9 -f qemu-system; rm -rf /tmp/avd/t2.avd /tmp/avd/t2.ini; yes | sdkmanager --uninstall "system-images;android-36;google_apis;x86_64" >/dev/null 2>&1
-IMG="system-images;android-37.2;google_apis;x86_64"; yes | sdkmanager --install "$IMG" >/tmp/sdk.log 2>&1; tail -c 100 /tmp/sdk.log | tr '\r\n' '  '; echo
-echo no | avdmanager create avd -n t3 -k "$IMG" -d pixel_7 --force >/tmp/avd.log 2>&1
-C=/tmp/avd/t3.avd/config.ini
-sed -i '/^hw.lcd\|^hw.ramSize\|^hw.keyboard\|^hw.cpu.ncore\|^disk.dataPartition\|^hw.gpu/d' $C
-printf 'hw.lcd.width=1080\nhw.lcd.height=2340\nhw.lcd.density=450\nhw.ramSize=5120\nhw.keyboard=no\nhw.cpu.ncore=4\ndisk.dataPartition.size=6G\nhw.gpu.enabled=yes\nhw.gpu.mode=swiftshader_indirect\n' >> $C
-nohup emulator -avd t3 -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -no-metrics -camera-back none -camera-front none >/tmp/emu.log 2>&1 &
-sleep 5; for i in $(seq 1 120); do [ "$(adb shell getprop sys.boot_completed 2>/dev/null | tr -d '\r')" = 1 ] && break; sleep 2; done
-sleep 8; adb root; sleep 3; adb wait-for-device; sleep 5
-adb shell "getprop sys.boot_completed; service list | wc -l; dumpsys webviewupdate | grep 'Current WebView package'; wm size; wm density; settings get secure navigation_mode; settings put system screen_off_timeout 2147483647; svc power stayon true; uptime"
-adb logcat -d -b crash | grep -E "FATAL|surfaceflinger|Cmdline" | tail -5; tail -3 /tmp/emu.log
+# a17a
+adb shell "cmd overlay enable-exclusive --category com.android.internal.systemui.navbar.threebutton; sleep 3; settings get secure navigation_mode; setprop persist.sys.locale tr-TR; settings put system screen_off_timeout 2147483647; svc power stayon true; ps -A -o PID,ETIME,NAME | grep -E 'surfaceflinger|system_server'"
+sleep 20; adb shell "ps -A -o PID,ETIME,NAME | grep -E 'surfaceflinger|system_server'; dumpsys activity activities | grep -m1 topResumed"
+[ -f ui.py ] || true
+python3 - <<'P'
+from ui import *
+O=os.environ['OUT']; D=json.load(open('/tmp/cz/veri.json'))
+W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
+sh('cmd uimode night no'); print('1.7:',adb('install','-r','-g','eski.apk',t=300)); a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(1); print(a.js('navigator.userAgent')[-60:])
+a.js("localStorage.setItem('cuzdan_name','Deneme');localStorage.setItem('cuzdan_permasked','1');localStorage.setItem('cuzdan_theme','dark');localStorage.setItem('cuzdan_v1',"+json.dumps(json.dumps(D))+")"); time.sleep(6); a.ws.close(); sh('am force-stop com.talha.cuzdan'); a.start(); a.wait(W1); time.sleep(1)
+print('1.7',a.js("(()=>{const d=document.createElement('div');d.style.cssText='position:fixed;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)';document.body.appendChild(d);const c=getComputedStyle(d);const r=[innerWidth,innerHeight,c.paddingTop,c.paddingBottom];d.remove();return r})()")); shot(O+'/12a.png'); a.ws.close()
+print('1.7.1:',adb('install','-r','/tmp/cz/yeni.apk',t=300)); a.start(); a.wait(W1); time.sleep(1); print('1.7.1 kayıt',a.js("[JSON.parse(localStorage.cuzdan_v1).txs.length,localStorage.cuzdan_no,CuzdanKasa.no()]")); shot(O+'/12b.png')
+P
