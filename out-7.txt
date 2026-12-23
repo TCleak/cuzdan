@@ -1,0 +1,28 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1256 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1226 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1349 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1479 2 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1269 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1268 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1263 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1417 1 sn
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+  başlat: Status: ok LaunchState: COLD TotalTime: 1229 1 sn
+0.0 sn, art arda 1 yazım -> beklenen 0-0 kalan None  KAYIP
+0.0 sn, art arda 1 yazım -> beklenen 1-0 kalan None  KAYIP
+0.3 sn, art arda 1 yazım -> beklenen 2-0 kalan None  KAYIP
+0.3 sn, art arda 3 yazım -> beklenen 3-2 kalan 3-2  duruyor
+1.0 sn, art arda 3 yazım -> beklenen 4-2 kalan 4-2  duruyor
+1.0 sn, art arda 6 yazım -> beklenen 5-5 kalan 5-5  duruyor
+2.5 sn, art arda 6 yazım -> beklenen 6-5 kalan 6-5  duruyor
+5 sn, art arda 6 yazım -> beklenen 7-5 kalan 7-5  duruyor
+0.0 sn, art arda 1 yazım -> beklenen 8-0 kalan 7-5  KAYIP
+[92 sn]
