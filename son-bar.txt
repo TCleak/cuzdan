@@ -1,0 +1,26 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+y171 telefon açık, uygulama koyu -> mLastAppearance=LIGHT_NAVIGATION_BARS
+kutu [192, 439.1861171722412, 2.8125, 760]
+klavye: mInputShown=true
+Failed to write while dumping service input_method: Broken pipe [481, 481.0666809082031, 0]
+geri 1 (klavye kapanır) -> [760, True]
+geri 2 (menüye döner) -> [True, False]
+geri 3 (menü kapanır) -> [False, 'Özet']
+sekmede geri -> Özet
+Özette geri (uygulamadan çıkar) -> tivityRecord{147824496 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t6}
+Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: WARM TotalTime: 1605 2 sn
+e17 telefon açık, uygulama koyu -> mLastAppearance=LIGHT_STATUS_BARS LIGHT_STATUS_BARS
+kutu [192, 439.1861171722412, 2.8125, 760]
+klavye: mInputShown=true
+Failed to write while dumping service input_method: Broken pipe [481, 481.0666809082031, 0]
+geri 1 (klavye kapanır) -> [760, True]
+geri 2 (menüye döner) -> [True, False]
+geri 3 (menü kapanır) -> [False, 'Özet']
+sekmede geri -> Özet
+Özette geri (uygulamadan çıkar) -> her/.NexusLauncherActivity t6}
+Failed to write while dumping service activity: Broken pipe
+Performing Streamed Install
+Success
+[47 sn]
