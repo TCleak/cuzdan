@@ -1,0 +1,20 @@
+12-23 14:21:07.936  9188  9188 F DEBUG   :       #04 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+12-23 14:21:07.936  9188  9188 F DEBUG   :       #05 pc 000000000004e31e  /system/lib64/libui.so (android::Gralloc5Mapper::lock(native_handle const*, unsigned long, android::Rect const&, int, void**, int*, int*) const+62) (BuildId: abad99c159a287189a3d0e7c7891
+12-23 14:21:16.254  9395  9395 F DEBUG   : Cmdline: system_server
+12-23 14:21:16.254  9395  9395 F DEBUG   : pid: 5145, ppid: 5071, tid: 5421, name: TaskSnapshotPer  >>> system_server <<<
+12-23 14:21:16.254  9395  9395 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-23 14:21:16.254  9395  9395 F DEBUG   : Abort message: 'Assertion failed: !rcEnc->featureInfo()->hasReadColorBufferDma'
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #00 pc 000000000005b06d  /apex/com.android.runtime/lib64/bionic/libc.so (abort+189) (BuildId: a22f4ef369369f1114fac7c57b71e9af)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #01 pc 00000000008d4f5d  /apex/com.android.art/lib64/libart.so (art::Runtime::Abort(char const*)+1517) (BuildId: 449c426f2c834473d8225fb8014e781e)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #02 pc 000000000001673e  /apex/com.android.art/lib64/libbase.so (android::base::SetAborter(std::__1::function<void (char const*)>&&)::$_0::__invoke(char const*)+62) (BuildId: 3977439e9d7dd5a2b7cd3884ef76b7cc)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #03 pc 000000000000bbdb  /system/lib64/liblog.so (__android_log_assert+315) (BuildId: 77bb73cbfcb317eb0e853a7089310d48)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #04 pc 0000000000005aef  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::readFromHost(cb_handle_t const&) const+543) (BuildId: c8e68b7e8729ffa345751186c065222f)
+12-23 14:21:16.254  9395  9395 F DEBUG   :       #05 pc 00000000000055c0  /vendor/lib64/hw/mapper.ranchu.so ((anonymous namespace)::GoldfishMapper::GoldfishMapper()::'lambda'(native_handle const*, unsigned long, ARect, int, void**)::__invoke(native_handle cons
+sürüm: versionName=1.7.1
+  başlat: Status: ok LaunchState: WARM TotalTime: 1454 2 sn
+WebView  Gecko) Version/4.0 Chrome/149.0.7827.5 Mobile Safari/537.36 kayıt 60 ['2', '2', 'dark']
+ 5077       03:26 surfaceflinger
+ 9532       01:59 system_server
+12201       01:24 com.talha.cuzdan
+13001       00:07 com.talha.cuzdan:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedP
+[9 sn]
