@@ -38,8 +38,24 @@
   const PRICE_KEYS = ['USD', 'EUR', 'GOLD', 'BTC', 'ETH'];
   const priceOf = (P, a) => (a === 'TRY' ? 1 : +P[a] || 0);
 
+  /* Bir çizim sürerken (W.once) aynı kartın, borcun ya da bakiyenin hesabı bir kez yapılır; çizim bitince saklanan sonuç silinir. */
+  let MEMO = null;
+  function once(fn) {
+    if (MEMO) return fn();
+    MEMO = new Map();
+    try { return fn(); } finally { MEMO = null; }
+  }
+  function keep(obj, txs, todayIn, make) {
+    if (!MEMO) return make();
+    const day = iso(midnight(todayIn)), h = MEMO.get(obj);
+    if (h && h.txs === txs && h.day === day) return h.v;
+    const v = make(); MEMO.set(obj, { txs, day, v });
+    return v;
+  }
+
   /* ---------- Kredi kartı ---------- */
-  function cardView(card, txs, todayIn) {
+  const cardView = (card, txs, todayIn) => keep(card, txs, todayIn, () => cardCalc(card, txs, todayIn));
+  function cardCalc(card, txs, todayIn) {
     const today = midnight(todayIn), todayIso = iso(today);
     const cd = +card.cutDay || 1, dd = +card.dueDay || 1;
     const start = parse(card.start || todayIso);
@@ -132,7 +148,8 @@
   }
 
   /* ---------- Hesap bakiyeleri ---------- */
-  function balances(S, todayIn) {
+  const balances = (S, todayIn) => keep(S, S.txs, todayIn, () => balanceCalc(S, todayIn));
+  function balanceCalc(S, todayIn) {
     const todayIso = iso(midnight(todayIn));
     const b = {};
     const debts = {};
@@ -156,7 +173,8 @@
   }
 
   /* ---------- Borçlar ---------- */
-  function debtView(d, txs, todayIn) {
+  const debtView = (d, txs, todayIn) => keep(d, txs, todayIn, () => debtCalc(d, txs, todayIn));
+  function debtCalc(d, txs, todayIn) {
     const todayIso = iso(midnight(todayIn));
     const pays = txs.filter(t => t.kind === 'debtpay' && t.debtId === d.id && t.date <= todayIso);
     const paid = pays.reduce((a, t) => a + (+t.amount || 0), 0);
@@ -531,6 +549,23 @@
   }
   const empty = () => ({ accounts: [], cards: [], debts: [], goals: [], budget: 0, cats: defaultCats(), prices: defaultPrices(), txs: [] });
 
+  /* Yedekten gelen veriyi denetle: bozuk kayıtlar ayıklanır, eksik bölümler varsayılanla tamamlanır. Sağlam veri aynen kalır. */
+  function sane(d) {
+    const objs = x => (Array.isArray(x) ? x.filter(y => y && typeof y === 'object' && !Array.isArray(y) && y.id != null && y.id !== '') : []);
+    const day = s => typeof s === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(s) && !isNaN(parse(s)), num = v => v != null && v !== '' && isFinite(+v);
+    const KIND = { expense: 1, income: 1, transfer: 1, cardpay: 1, debtpay: 1 };
+    const o = Object.assign(empty(), d), all = Array.isArray(d.txs) ? d.txs : [];
+    o.txs = objs(all).filter(t => KIND[t.kind] && day(t.date) && num(t.amount));
+    o.accounts = objs(d.accounts); o.cards = objs(d.cards); o.debts = objs(d.debts); o.goals = objs(d.goals);
+    o.accounts.concat(o.cards, o.debts, o.goals).forEach(x => { if (typeof x.name !== 'string') x.name = x.name == null ? 'Adsız' : String(x.name); });
+    o.cards.forEach(c => { if (!day(c.start)) c.start = o.txs.reduce((m, t) => (t.cardId === c.id && t.date < m ? t.date : m), iso(new Date())); });
+    const cats = objs(d.cats).filter(c => typeof c.name === 'string' && (c.kind === 'exp' || c.kind === 'inc'));
+    o.cats = cats.length ? cats : defaultCats();
+    if (!d.prices || typeof d.prices !== 'object') o.prices = defaultPrices();
+    if (!num(o.budget)) o.budget = 0;
+    return { data: o, dropped: all.length - o.txs.length };
+  }
+
   function demo(todayIn) {
     const t = midnight(todayIn);
     const ago = n => iso(addDays(t, -n));
@@ -583,7 +618,7 @@
 
   root.WL = {
     pad, iso, parse, midnight, toC, addDays, addMonths, monthsTouched, cutOf, cutOnOrAfter, cutOnOrBefore, nextCut, dueAfter,
-    PRICE_KEYS, priceOf, cardView, balances, debtView, netWorth, summarize, spendRows, catRows, upcoming, yukPlani, parseAmount, parseQuick, goalView, forecast, monthBudget, poolBudget, defaultPrices, defaultCats, empty, demo,
+    PRICE_KEYS, priceOf, cardView, balances, debtView, netWorth, summarize, spendRows, catRows, upcoming, yukPlani, parseAmount, parseQuick, goalView, forecast, monthBudget, poolBudget, defaultPrices, defaultCats, empty, demo, once, sane,
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = root.WL;
 })(typeof window !== 'undefined' ? window : globalThis);
