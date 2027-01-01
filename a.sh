@@ -1,3 +1,2 @@
-# son
-adb emu kill >/dev/null 2>&1
-BITTI
+# hazirlik18
+echo telefon hazir; adb shell getprop ro.build.version.release
