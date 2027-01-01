@@ -1,0 +1,37 @@
+  başlat: Status: ok LaunchState: HOT TotalTime: 232 0 sn
+2027-01-02 önce ['₺1.100,00', 'Günlük ₺500,00 + dünden ₺600,00 | 3 gün kaldı · dönem sonu 4 Oca', ['₺1.100,00', '₺1.600,00', '₺2.100,00']]
+  yok: .qm-it[data-v=expense]
+  yok: [data-act=np][data-v="2"]
+  yok: [data-act=np][data-v="5"]
+  yok: [data-act=np][data-v="0"]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzPick]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=qasave]
+250 harcandı, kart: ['₺1.100,00', 'Günlük ₺500,00 + dünden ₺600,00 | 3 gün kaldı · dönem sonu 4 Oca', ['₺1.100,00', '₺1.600,00', '₺2.100,00']] kayıt 27
+  widget: {'küçük': ['Bugün', '₺1.100,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.100,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+2027-01-03 uygulama AÇILMADAN widget: {'küçük': ['Bugün', '₺1.600,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.600,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+  başlat: Status: ok LaunchState: WARM TotalTime: 1107 1 sn
+  kart: ['₺1.600,00', 'Günlük ₺500,00 + dünden ₺1.100,00 | 2 gün kaldı · dönem sonu 4 Oca', ['₺1.600,00', '₺1.600,00', '₺2.100,00']]
+  yok: .qm-it[data-v=expense]
+  yok: [data-act=np][data-v="1"]
+  yok: [data-act=np][data-v="5"]
+  yok: [data-act=np][data-v="0"]
+  yok: [data-act=np][data-v="0"]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzPick]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=qasave]
+1500 harcandı (aşım), kart: ['₺1.600,00', 'Günlük ₺500,00 + dünden ₺1.100,00 | 2 gün kaldı · dönem sonu 4 Oca', ['₺1.600,00', '₺1.600,00', '₺2.100,00']]
+  widget: {'küçük': ['Bugün', '₺1.600,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.600,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+2027-01-04 aşımdan sonraki gün widget: {'küçük': ['Bugün', '₺2.100,00'], 'büyük': ['Bugün harcayabileceğin', '₺2.100,00', '−₺400,00', '₺2.100,00', '₺2.100,00', '₺6.600,00']}
+  başlat: Status: ok LaunchState: WARM TotalTime: 1404 2 sn
+  kart: ['₺2.100,00', 'Günlük ₺500,00 + dünden ₺1.600,00 | 1 gün kaldı · dönem sonu 4 Oca', ['₺2.100,00', '₺2.100,00', '₺2.100,00']]
+hata kaydı: yok
+[56 sn]
