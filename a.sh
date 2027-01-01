@@ -1,4 +1,4 @@
-# wid1
+# wid2
 cat > ui.py <<'P'
 from cihaz import *
 import xml.etree.ElementTree as ET
@@ -29,10 +29,13 @@ P
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-sh('input keyevent 3'); time.sleep(2); sh('input swipe 540 1250 540 1251 1200'); time.sleep(2); print(tapt('Widgets',w=3.5)); print([t[0] for t in texts()][:10])
-r=find('Search'); print(r[:2])
+sh('input tap 540 1200'); time.sleep(2); K=find('Add'); print(K[:2]); 
+if K: sh(f'input tap {K[0][0]} {K[0][1]}'); time.sleep(3)
+# büyük
+sh('input keyevent 3'); time.sleep(2); sh('input swipe 540 1500 540 1501 1200'); time.sleep(2); tapt('Widgets',w=3.5); r=find('Search'); 
 if r: sh(f'input tap {r[0][0]} {r[0][1]}'); time.sleep(1.5); sh('input text cuz'); time.sleep(3); sh('input keyevent 4'); time.sleep(1.5)
-r=find('Cüzdan'); print(r[:5])
-if r: sh(f'input tap {r[-1][0]} {r[-1][1]}'); time.sleep(3)
-print(texts()[:24]); shot(O+'/31a.png')
+r=find('Cüzdan'); sh(f'input tap {r[-1][0]} {r[-1][1]}'); time.sleep(2.5); sh('input swipe 540 1900 540 1000 500'); time.sleep(2); T=[x for x in find('Cüzdan (büyük)') if 'wide' not in x[2] and 'küçük' not in x[2]]; print(T[:2]); y=T[0][3][1]-250 if T else 1200
+sh(f'input tap 540 {y}'); time.sleep(2); K=[x for x in find('Add') ]; print(K[:3])
+if K: sh(f'input tap {K[-1][0]} {K[-1][1]}'); time.sleep(3)
+sh('input keyevent 3'); time.sleep(2.5); d=sh('dumpsys appwidget'); w=d[d.find('Widgets:'):d.find('Hosts:')]; print('widget sayısı',w.count('com.talha.cuzdan/')); print([t[0] for t in texts()][:30]); shot(O+'/32a.png')
 P
