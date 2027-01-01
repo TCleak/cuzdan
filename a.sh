@@ -1,4 +1,4 @@
-# wid5
+# wid6
 cat > ui.py <<'P'
 from cihaz import *
 import xml.etree.ElementTree as ET
@@ -45,7 +45,7 @@ def gider(t):
         if a.js("[...document.querySelectorAll('[data-act=qasave]')].some(e=>e.offsetParent)"): break
         tik('[data-act=wzNext]',1.2)
     tik('[data-act=qasave]',1.8)
-import xml.dom.minidom; OFF=int(re.search(r'class="android.webkit.WebView"[^>]*bounds="\[0,(\d+)\]',dump()).group(1)); print('sayfa üst boşluğu',OFF); sh('date 010208302027.00'); time.sleep(1); print(sh('date +%F'),'önce',a.js(K)); gider('250'); print('250 harcandı, kart:',a.js(K),'kayıt',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length")); shot(O+'/34b.png'); a.ws.close(); time.sleep(1); print('  widget:',wid()); sh('kill -9 $(pidof com.talha.cuzdan)')
+OFF=next(int(re.findall(r'\d+',n.get('bounds'))[1]) for n in dump().iter() if n.get('class')=='android.webkit.WebView'); print('sayfa üst boşluğu',OFF); sh('date 010208302027.00'); time.sleep(1); print(sh('date +%F'),'önce',a.js(K)); gider('250'); print('250 harcandı, kart:',a.js(K),'kayıt',a.js("JSON.parse(localStorage.cuzdan_v1).txs.length")); shot(O+'/34b.png'); a.ws.close(); time.sleep(1); print('  widget:',wid()); sh('kill -9 $(pidof com.talha.cuzdan)')
 sh('date 010308302027.00'); time.sleep(1); yenile(); print(sh('date +%F'),'uygulama AÇILMADAN widget:',wid()); a=App(); a.start(); a.wait(W1); time.sleep(2); print('  kart:',a.js(K)); gider('1500'); print('1500 harcandı (aşım), kart:',a.js(K)); a.ws.close(); time.sleep(1); print('  widget:',wid()); sh('kill -9 $(pidof com.talha.cuzdan)')
 sh('date 010408302027.00'); time.sleep(1); yenile(); print(sh('date +%F'),'aşımdan sonraki gün widget:',wid()); a=App(); a.start(); a.wait(W1); time.sleep(2); print('  kart:',a.js(K)); print('hata kaydı:',sh("logcat -d | grep -iE 'chromium.*(Uncaught|TypeError|ReferenceError)|FATAL EXCEPTION' | grep -iE 'cuzdan|localhost' | tail -3") or 'yok'); sh('settings put global auto_time 1')
 P
