@@ -1,0 +1,8 @@
+  başlat: Status: ok LaunchState: UNKNOWN (0) TotalTime: 0 0 sn
+Traceback (most recent call last):
+  File "<stdin>", line 19, in <module>
+  File "/usr/lib/python3.12/re/__init__.py", line 177, in search
+    return _compile(pattern, flags).search(string)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: expected string or bytes-like object, got 'xml.etree.ElementTree.Element'
+[5 sn]
