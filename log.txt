@@ -1,1 +1,2 @@
 15:11:55 çekirdek: 4 bellek: 15 GB kvm: /dev/kvm
+15:12:39 kurulum bitti: % Unzipping... x86_64/vendor.img     [=======================================] 100% Unzipping... x86_64/vendor.img      
