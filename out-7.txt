@@ -1,0 +1,22 @@
+  başlat: Status: ok LaunchState: HOT TotalTime: 705 1 sn
+  yok: .qm-it[data-v=expense]
+  yok: [data-act=np][data-v="2"]
+  yok: [data-act=np][data-v="5"]
+  yok: [data-act=np][data-v="0"]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzPick]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=wzNext]
+  yok: [data-act=qasave]
+bugün 250 harcandı, kart: ['₺600,00', 'Günlük ₺500,00 + dünden ₺100,00 | 4 gün kaldı · dönem sonu 4 Oca', ['₺600,00', '₺1.600,00', '₺2.100,00']]
+  widget: {'küçük': ['Bugün', '₺600,00'], 'büyük': ['Bugün harcayabileceğin', '₺600,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+2 Ocak 2027-01-02 uygulama AÇILMADAN widget: {'küçük': ['Bugün', '₺1.100,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.100,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+3 Ocak 2027-01-03 uygulama AÇILMADAN widget: {'küçük': ['Bugün', '₺1.600,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.600,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+4 Ocak, dönemin son günü 2027-01-04 uygulama AÇILMADAN widget: {'küçük': ['Bugün', '₺2.100,00'], 'büyük': ['Bugün harcayabileceğin', '₺2.100,00', '−₺400,00', '₺2.100,00', '₺2.100,00', '₺6.600,00']}
+5 Ocak, yeni dönem 2027-01-05 uygulama AÇILMADAN widget: {'küçük': ['Bugün', '₺500,00'], 'büyük': ['Bugün harcayabileceğin', '₺500,00', '−₺400,00', '₺3.000,00', '₺15.500,00', '₺6.600,00']}
+  başlat: Status: ok LaunchState: COLD TotalTime: 1451 2 sn
+2 Ocak uygulama açılınca kart: ['₺1.100,00', 'Günlük ₺500,00 + dünden ₺600,00 | 3 gün kaldı · dönem sonu 4 Oca', ['₺1.100,00', '₺1.600,00', '₺2.100,00']]
+  widget: {'küçük': ['Bugün', '₺1.100,00'], 'büyük': ['Bugün harcayabileceğin', '₺1.100,00', '−₺400,00', '₺1.600,00', '₺2.100,00', '₺6.600,00']}
+[58 sn]
