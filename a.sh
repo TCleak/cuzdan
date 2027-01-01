@@ -1,4 +1,4 @@
-# kur18c
+# wid1
 cat > ui.py <<'P'
 from cihaz import *
 import xml.etree.ElementTree as ET
@@ -29,14 +29,10 @@ P
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
-sh('pm uninstall com.talha.cuzdan'); print('1.7.2',adb('install','-r','-g','eski.apk',t=300)[-9:]); a=App(); a.start(); a.wait("document.readyState==='complete'&&!!document.querySelector('#app')"); time.sleep(1.5)
-import datetime as DT
-T=DT.date.fromisoformat(sh('date +%F')); s=DT.date(T.year if T.month>1 or T.day>=5 else T.year-1,(T.month if T.day>=5 else (T.month-2)%12+1),5); n=(T-s).days
-D={'accounts':[{'id':'a1','name':'Nakit','type':'cash','asset':'TRY','opening':20000}],'cards':[],'debts':[],'goals':[],'budget':15500,'budgetDay':5,'txs':[]}
-for i in range(n): D['txs'].append({'id':f'p{i}','kind':'expense','accountId':'a1','catId':'market','amount':400 if i==n-1 else 500,'date':(s+DT.timedelta(days=i)).isoformat(),'ts':i+1})
-print('tarih',T,'dönem başı',s,'gün',n+1); a.js("(()=>{const E=JSON.parse(localStorage.cuzdan_v1||'{}');localStorage.setItem('cuzdan_name','Deneme');localStorage.setItem('cuzdan_permasked','1');localStorage.setItem('cuzdan_theme','dark');localStorage.setItem('cuzdan_v1',JSON.stringify(Object.assign(E,"+json.dumps(D)+")))})()"); time.sleep(3); a.ws.close(); sh('am force-stop com.talha.cuzdan'); a.start(); a.wait(W1); time.sleep(1.2)
-K="(()=>{const c=document.querySelector('.bcard');return c?[c.querySelector('.bbig').textContent,c.querySelector('.bsub').innerText,c.querySelectorAll('.bs b')[1].textContent]:document.querySelector('main').innerText.slice(0,200)})()"; N="JSON.parse(localStorage.cuzdan_v1).txs.length"
-print('1.7.2 kart:',a.js(K),'kayıt',a.js(N)); a.ws.close()
-print('1.8:',adb('install','-r','/tmp/cz/yeni.apk',t=300)[-9:],sh('dumpsys package com.talha.cuzdan | grep -m1 versionName')); a.start(); a.wait(W1); time.sleep(1.5); print('1.8 kart:',a.js(K),'kayıt',a.js(N),a.js("JSON.parse(localStorage.cuzdan_v1).carryFrom")); shot(O+'/30b.png')
+sh('input keyevent 3'); time.sleep(2); sh('input swipe 540 1250 540 1251 1200'); time.sleep(2); print(tapt('Widgets',w=3.5)); print([t[0] for t in texts()][:10])
+r=find('Search'); print(r[:2])
+if r: sh(f'input tap {r[0][0]} {r[0][1]}'); time.sleep(1.5); sh('input text cuz'); time.sleep(3); sh('input keyevent 4'); time.sleep(1.5)
+r=find('Cüzdan'); print(r[:5])
+if r: sh(f'input tap {r[-1][0]} {r[-1][1]}'); time.sleep(3)
+print(texts()[:24]); shot(O+'/31a.png')
 P
