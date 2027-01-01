@@ -1,0 +1,11 @@
+Performing Streamed Install
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 2427 3 sn
+telefon tarihi 2027-01-01 ay 31 gün
+  başlat: Status: ok LaunchState: COLD TotalTime: 2280 2 sn
+1.7.2 kart: ['₺500,00', 'Günlük ≈ ₺500,00 · 31 gün kaldı'] kayıt 0
+1.8: Performing Streamed Install
+Success versionName=1.8
+  başlat: Status: ok LaunchState: WARM TotalTime: 1892 2 sn
+1.8 kart: ['₺500,00', 'Günlük ≈ ₺500,00 · 31 gün kaldı'] kayıt 0 2026-12-31
+[32 sn]
