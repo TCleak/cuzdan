@@ -1,4 +1,4 @@
-# wid2
+# wid3
 cat > ui.py <<'P'
 from cihaz import *
 import xml.etree.ElementTree as ET
@@ -29,13 +29,23 @@ P
 python3 - <<'P'
 from ui import *
 O=os.environ['OUT']
-sh('input tap 540 1200'); time.sleep(2); K=find('Add'); print(K[:2]); 
-if K: sh(f'input tap {K[0][0]} {K[0][1]}'); time.sleep(3)
-# büyük
-sh('input keyevent 3'); time.sleep(2); sh('input swipe 540 1500 540 1501 1200'); time.sleep(2); tapt('Widgets',w=3.5); r=find('Search'); 
-if r: sh(f'input tap {r[0][0]} {r[0][1]}'); time.sleep(1.5); sh('input text cuz'); time.sleep(3); sh('input keyevent 4'); time.sleep(1.5)
-r=find('Cüzdan'); sh(f'input tap {r[-1][0]} {r[-1][1]}'); time.sleep(2.5); sh('input swipe 540 1900 540 1000 500'); time.sleep(2); T=[x for x in find('Cüzdan (büyük)') if 'wide' not in x[2] and 'küçük' not in x[2]]; print(T[:2]); y=T[0][3][1]-250 if T else 1200
-sh(f'input tap 540 {y}'); time.sleep(2); K=[x for x in find('Add') ]; print(K[:3])
-if K: sh(f'input tap {K[-1][0]} {K[-1][1]}'); time.sleep(3)
-sh('input keyevent 3'); time.sleep(2.5); d=sh('dumpsys appwidget'); w=d[d.find('Widgets:'):d.find('Hosts:')]; print('widget sayısı',w.count('com.talha.cuzdan/')); print([t[0] for t in texts()][:30]); shot(O+'/32a.png')
+W1="document.querySelector('#splash')&&document.querySelector('#splash').classList.contains('gone')"
+K="(()=>{const c=document.querySelector('.bcard');return c?[c.querySelector('.bbig').textContent,c.querySelector('.bsub').innerText.replace('\\n',' | '),[...c.querySelectorAll('.bs b')].map(e=>e.textContent)]:null})()"
+def wid():
+    sh('input keyevent 3'); time.sleep(1.5); t=[x[0] for x in texts()]; i=t.index('Cüzdan (büyük)') if 'Cüzdan (büyük)' in t else 0; j=t.index('Cüzdan (küçük)') if 'Cüzdan (küçük)' in t else 0; L=t[i+1:i+14]; return {'küçük':t[j+1:j+3],'büyük':[x for x in L if '₺' in x or 'Bugün' in x or 'aş' in x]}
+def yenile(): sh('am broadcast -a android.intent.action.TIMEZONE_CHANGED -n com.talha.cuzdan/.BootReceiver'); time.sleep(2)
+sh('settings put global auto_time 0'); a=App(); a.start(); a.wait(W1); time.sleep(.8)
+def tik(q,w=.9):
+    r=a.js(f"(()=>{{const e=[...document.querySelectorAll({json.dumps(q)})].filter(x=>x.offsetParent||getComputedStyle(x).position==='fixed')[0];if(!e)return null;const r=e.getBoundingClientRect();return [(r.left+r.width/2)*devicePixelRatio,(r.top+r.height/2)*devicePixelRatio]}})()")
+    if not r: print('  yok:',q); return
+    sh(f'input tap {int(r[0])} {int(r[1])}'); time.sleep(w)
+tik('.fab',1.2); tik('.qm-it[data-v=expense]',1.3); [tik(f'[data-act=np][data-v="{k}"]',.35) for k in '250']; tik('[data-act=wzNext]',1.2); tik('[data-act=wzPick]',1.2)
+for i in range(4):
+    if a.js("[...document.querySelectorAll('[data-act=qasave]')].some(e=>e.offsetParent)"): break
+    tik('[data-act=wzNext]',1.2)
+tik('[data-act=qasave]',1.6); print('bugün 250 harcandı, kart:',a.js(K)); a.ws.close(); time.sleep(1); print('  widget:',wid()); shot(O+'/33a.png')
+sh('am kill com.talha.cuzdan'); sh('kill -9 $(pidof com.talha.cuzdan)')
+for gun,ad in (('0102','2 Ocak'),('0103','3 Ocak'),('0104','4 Ocak, dönemin son günü'),('0105','5 Ocak, yeni dönem')):
+    sh(f'date {gun}08302027.00'); time.sleep(1); yenile(); print(ad,sh('date +%F'),'uygulama AÇILMADAN widget:',wid()); shot(O+f'/33_{gun}.png'); sh('kill -9 $(pidof com.talha.cuzdan)')
+sh('date 010208302027.00'); time.sleep(1); a=App(); a.start(); a.wait(W1); time.sleep(1); print('2 Ocak uygulama açılınca kart:',a.js(K)); a.ws.close(); time.sleep(1); print('  widget:',wid())
 P
