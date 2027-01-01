@@ -1,0 +1,6 @@
+[(539, 1566, 'Add|Add Cüzdan (küçük) widget', [433, 1499, 646, 1634])]
+[(539, 2123, 'Cüzdan (büyük)|', [402, 2097, 677, 2150])]
+[(539, 2172, 'Add|Add Cüzdan (büyük) widget', [433, 2105, 646, 2240])]
+widget sayısı 2
+['At a glance', 'Fri, Jan 1', 'Cüzdan (küçük)', 'Bugün', '₺600,00', 'Toplam ₺6.600,00', '+', 'Cüzdan (büyük)', 'Bugün harcayabileceğin', '₺600,00', '+', 'Market', 'Dün', '−₺400,00', 'Bu hafta', '₺1.600,00', 'Bu dönem', '₺2.100,00', 'Toplam', '₺6.600,00', 'Home', 'Phone', 'Messages', 'Gmail', 'Chrome', 'Camera', 'Google search', 'Google app', 'Voice search', 'Google Lens']
+[49 sn]
