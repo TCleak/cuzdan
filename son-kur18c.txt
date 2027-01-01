@@ -1,0 +1,11 @@
+1.7.2 l
+Success
+  başlat: Status: ok LaunchState: COLD TotalTime: 1861 2 sn
+tarih 2027-01-01 dönem başı 2026-12-05 gün 28
+  başlat: Status: ok LaunchState: COLD TotalTime: 1161 1 sn
+1.7.2 kart: ['₺525,00', 'Günlük ≈ ₺525,00 · 4 gün kaldı · dönem sonu 4 Oca', '₺1.575,00'] kayıt 27
+1.8: l
+Success versionName=1.8
+  başlat: Status: ok LaunchState: WARM TotalTime: 1735 2 sn
+1.8 kart: ['₺600,00', 'Günlük ₺500,00 + dünden ₺100,00\n4 gün kaldı · dönem sonu 4 Oca', '₺1.600,00'] kayıt 27 2026-12-31
+[27 sn]
